@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Real Kashi · Content Curator (Local Export Only)</title><link href="../../css/ghats-v2.css" rel="stylesheet"><link rel="stylesheet" href="../../css/ghats-admin.css"></head>
+<body><main class="admin"><a href="./" class="brand" style="margin-bottom:18px">← Back to Real Kashi Journey</a><h1 style="font:500 32px Georgia,serif">Real Kashi · Content Curator</h1>
+<p class="notice"><strong>Draft export only — no server credentials.</strong> This browser-based editorial workspace changes an in-memory copy and lets you download checked JSON. It does <strong>not</strong> write to GitHub or the production database. Only an approved maintainer should review and commit exported data. All submitted photographs must have source, photographer and licence.</p>
+<div class="row"><label style="margin:0">Import reviewed JSON <input id="import" type="file" accept="application/json,.json"></label><button id="export" class="button primary">Validate & Download JSON</button><button id="reset" class="button">Reset to published snapshot</button></div>
+<div id="summary" class="footnote" role="status"></div><div class="admin-grid"><section><h2>Landmark records</h2><input id="filter" placeholder="Find stop"><div class="place-list" id="records" style="max-height:70vh;overflow:auto"></div></section>
+<section><h2 id="editing">Edit stop</h2>
+<label>English name <input id="name"></label><label>Hindi name <input id="hi"></label>
+<div class="row"><label>Latitude <input id="lat" type="number" step="any"></label><label>Longitude <input id="lng" type="number" step="any"></label></div>
+<p class="footnote">Leave coordinates blank if unverified. Do not estimate locations manually.</p>
+<label>Location background <textarea id="summaryText"></textarea></label><label>What to see <textarea id="features"></textarea></label>
+<label>Coordinates / history source URL <input id="source" type="url"></label>
+<h3>Photographs</h3><p class="footnote">One record per image. Include verified site, photographer and exact rights information. Unreviewed results must not be mislabelled.</p><div id="photos"></div>
+<button id="addPhoto" class="button">+ Add photograph</button>
+<div class="preview" id="preview"></div>
+<div class="row"><button id="save" class="button primary">Apply edits to draft</button><span id="result" aria-live="polite" class="footnote"></span></div>
+</section></div></main>
+<script src="../../js/ghats-admin-0.js"></script></body></html>

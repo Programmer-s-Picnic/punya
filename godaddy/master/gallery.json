@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "image": "../assets/images/photos/river-temple.jpeg",
+      "alt": "Kashi Vishwanath above the Ganga",
+      "category": "KASHI · RIVERFRONT",
+      "title": "Temple above the river",
+      "description": "The skyline of Kashi rises directly from the Ganga."
+    },
+    {
+      "image": "../assets/images/photos/kashi-vishwanath.jpeg",
+      "alt": "Kashi Vishwanath temple spires",
+      "category": "KASHI · DARSHAN",
+      "title": "Golden spires of Vishwanath",
+      "description": "A close view of the sacred heart of the city."
+    },
+    {
+      "image": "../assets/images/photos/vishwanath-entrance.jpeg",
+      "alt": "Entrance to Kashi Vishwanath temple",
+      "category": "KASHI · ARRIVAL",
+      "title": "At the temple threshold",
+      "description": "Pilgrims gather before entering for darshan."
+    },
+    {
+      "image": "../assets/images/photos/ganga-ghat.jpeg",
+      "alt": "Heritage building on a Ganga ghat",
+      "category": "KASHI · GHATS",
+      "title": "Architecture beside the river",
+      "description": "The riverfront preserves layers of royal and sacred history."
+    },
+    {
+      "image": "../assets/images/photos/night-ghat.jpeg",
+      "alt": "Illuminated Ganga ghat at night",
+      "category": "KASHI · EVENING",
+      "title": "The ghats after sunset",
+      "description": "Riverfront steps glow as the evening settles."
+    },
+    {
+      "image": "../assets/images/photos/manikarnika-ghat.jpeg",
+      "alt": "Manikarnika Ghat in Varanasi",
+      "category": "KASHI · MOKSHA",
+      "title": "Manikarnika",
+      "description": "A powerful place approached with respect and context."
+    },
+    {
+      "image": "../assets/images/photos/colorful-ghat.jpeg",
+      "alt": "Colourful buildings on Varanasi ghats",
+      "category": "KASHI · COLOUR",
+      "title": "The painted riverfront",
+      "description": "Every facade adds another layer to the city."
+    },
+    {
+      "image": "../assets/images/photos/royal-palace.jpeg",
+      "alt": "Historic palace architecture in Varanasi",
+      "category": "KASHI · HERITAGE",
+      "title": "Royal footprints",
+      "description": "Palaces and mansions speak of Kashi's many patrons."
+    },
+    {
+      "image": "../assets/images/photos/bhu-temple.jpeg",
+      "alt": "Temple building at Banaras Hindu University",
+      "category": "KASHI · SOUTH",
+      "title": "BHU temple circuit",
+      "description": "A spacious, calmer part of a complete Kashi journey."
+    },
+    {
+      "image": "../assets/images/sarnath.svg",
+      "alt": "Sarnath stupa and Dharma wheel",
+      "category": "SARNATH · STILLNESS",
+      "title": "Where Dharma turned",
+      "description": "A place of stillness where the Buddha gave his first sermon and the Dharma wheel began to turn."
+    },
+    {
+      "image": "../assets/images/prayagraj.svg",
+      "alt": "Boats at Triveni Sangam",
+      "category": "PRAYAGRAJ · SANGAM",
+      "title": "Three rivers, one confluence",
+      "description": "At Triveni Sangam, pilgrimage gathers around the sacred meeting of rivers."
+    },
+    {
+      "image": "../assets/images/ayodhya.svg",
+      "alt": "Temple skyline of Ayodhya",
+      "category": "AYODHYA · RAMAYANA",
+      "title": "A journey into devotion",
+      "description": "Temple, river and Ramayana memory shape the sacred atmosphere of Ayodhya."
+    }
+  ]
+}

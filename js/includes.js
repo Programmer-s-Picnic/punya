@@ -34,7 +34,7 @@
         await fetch(
           root
           +
-          "includes/"
+          "html/includes/"
           +
           file
           +
@@ -186,6 +186,12 @@
         );
 
 
+      fetch("https://cserver.learnwithchampak.live/punya/master/site.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Settings unavailable");return r.json()}).then(settings=>{
+        if(!/^\d{7,15}$/.test(settings.whatsapp)||!/^\+?\d{7,15}$/.test(settings.phone))throw Error("Invalid contact settings");
+        document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a=>{a.href="https://wa.me/"+settings.whatsapp;if(a.textContent.trim().startsWith("WhatsApp +"))a.textContent="WhatsApp "+settings.phone;});
+        document.querySelectorAll('a[href^="tel:"]').forEach(a=>{a.href="tel:"+settings.phone;if(a.textContent.trim().startsWith("Call +"))a.textContent="Call "+settings.phone;});
+      }).catch(()=>{});
+
       const menu=
         document.querySelector(
           ".menu"
@@ -288,7 +294,7 @@
   pageShowStyle.href=
     root
     +
-    "assets/css/page-show.css?v=11";
+    "css/page-show.css?v=11";
 
 
   document.head.appendChild(
@@ -309,7 +315,7 @@
   pageShowScript.src=
     root
     +
-    "assets/js/page-show.js?v=11";
+    "js/page-show.js?v=11";
 
 
   pageShowScript.defer=true;

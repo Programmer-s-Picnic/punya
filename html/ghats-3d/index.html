@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101b2d">
+<meta name="description" content="Walk the virtual Ganga riverfront from Shooltankeshwar Mahadev through 84 traditional Kashi ghats to the Ganga–Varuna Sangam on mobile or desktop.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Walk the Ghats in 3D | Punya Yatra">
+<meta property="og:description" content="Explore Shooltankeshwar Mahadev, the 84 historic ghats and the Ganga–Varuna Sangam in a walkable 3D pilgrimage.">
+<meta property="og:image" content="https://punyayatra.in/assets/images/photos/river-temple.jpeg">
+<meta property="og:url" content="https://punyayatra.in/ghats-3d/">
+<link rel="canonical" href="https://punyayatra.in/ghats-3d/">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<title>Walk the Ghats in 3D | Punya Yatra · Varanasi</title>
+<link rel="stylesheet" href="../css/ghats-3d.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Walk the Ghats in 3D","url":"https://punyayatra.in/ghats-3d/","description":"An artistic 3D exploration from Shooltankeshwar Mahadev to the Ganga–Varuna Sangam with landmark photographs and an 84-ghat directory.","isPartOf":{"@type":"WebSite","name":"Punya Yatra","url":"https://punyayatra.in/"}}</script>
+</head>
+<body class="intro">
+<div id="scene" aria-label="Interactive 3D scene spanning Shooltankeshwar Mahadev to the Ganga Varuna Sangam"></div><div class="vignette"></div>
+<header class="top"><a href="../" class="brand" aria-label="Return to Punya Yatra home"><span class="brand-mark" aria-hidden="true">ॐ</span><span><strong>Punya Yatra</strong><small>Immersive Kashi</small></span></a><div class="top-actions"><button id="reset" class="chip" title="Return to starting view">↺ Reset view</button><button id="showAllGhats" class="chip" aria-controls="routePanel" aria-expanded="false">84 Ghats</button><button id="time" class="chip" aria-pressed="false" title="Switch between sunrise and evening">☀ Sunrise</button><button id="helpBtn" class="chip iconbtn" title="Help" aria-label="How to explore">?</button></div></header>
+<div class="banner" id="banner"><div class="eyebrow">The sacred river journey · Varanasi</div><h1>Walk beside<br><em>the Ganga.</em></h1><p>Journey from Shooltankeshwar Mahadev past the 84 historic ghats to the sacred Ganga–Varuna Sangam.</p><button id="start" class="cta">Begin the journey <span aria-hidden="true">→</span></button></div>
+<div id="markers" aria-label="Explore landmarks"></div><aside id="routePanel" aria-label="Directory of 84 Varanasi ghats" aria-hidden="true"><div class="route-head"><div><small>THE GHATS IN SEQUENCE</small><h2>All 84 Ghats</h2></div><button id="closeGhats" aria-label="Close ghats directory">✕</button></div><p>South to north, Assi to Adi Keshav. Shooltankeshwar lies farther south; the confluence is the northern endpoint.</p><input id="ghatSearch" type="search" placeholder="Search a ghat (e.g. Kedar)" aria-label="Search all ghats"><div id="allGhats"></div><small>The 3D model is an artistic reconstruction; names and counts vary by source.</small></aside>
+<section class="side" aria-live="polite">
+  <small id="areaType">YOUR VIRTUAL STOP</small>
+  <h2 id="areaName">Shooltankeshwar Mahadev</h2>
+  <figure id="landmarkFigure" class="landmark-figure" hidden>
+    <button type="button" id="enlargePhoto" class="landmark-image" aria-label="Open landmark photograph"><img id="landmarkPhoto" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></button>
+    <figcaption class="photo-meta"><span id="landmarkPhotoCredit"></span><a id="landmarkPhotoSource" target="_blank" rel="noopener noreferrer">Photo and licence</a></figcaption>
+  </figure>
+  <div class="photo-placeholder" id="landmarkPhotoPlaceholder">▧ <span>Exploring verified photographs for this landmark.</span></div>
+  <p id="areaText">The southern sacred gateway of this virtual river journey.</p>
+  <div class="tip" id="hint">Use A / D to move sideways, W / S to walk, and drag to look around.</div></section>
+<div class="modes" aria-label="Viewing modes"><button class="chip mode active" data-mode="overview"><b>◇ Aerial view</b><span>See the riverfront</span></button><button class="chip mode" data-mode="walk"><b>♙ Walk the steps</b><span>Explore freely</span></button><button class="chip mode" data-mode="boat"><b>≈ River cruise</b><span>See the ghats by boat</span></button></div>
+<nav id="ghatbar" class="gbar" aria-label="Visit a ghat"></nav>
+<div id="joystick" aria-label="Virtual walking joystick"><div id="stick"></div></div>
+<div id="status" role="status"></div>
+<div id="photoDialog" role="dialog" aria-modal="true" aria-label="Landmark photograph" aria-hidden="true">
+  <button id="closePhoto" aria-label="Close photograph">✕</button>
+  <img id="expandedPhoto" class="photo-view" alt="">
+  <div class="photo-footer"><p id="expandedPhotoCaption"></p><a id="expandedPhotoSource" target="_blank" rel="noopener noreferrer">Original photograph and licence</a></div>
+</div><div class="credit">Artistic 3D interpretation · Not to scale<br>Developed and maintained by Champak Roy</div>
+<div id="loader"><div><div class="spinner"></div><h2>Preparing the ghats of Kashi</h2><p>Building the river, carved steps and old city skyline in 3D…</p><button id="retry" class="cta" onclick="location.reload()">Try again</button><a id="photoFallback" href="../gallery/" class="cta" style="display:none;background:#263e55;border:1px solid #ffffff60;color:#fff;margin-left:6px">View Kashi photos</a></div></div>
+<div id="help" role="dialog" aria-modal="true" aria-labelledby="helpTitle"><div class="help-card"><h2 id="helpTitle">How to explore Kashi</h2><p>Choose a ghat from the bottom ribbon or use any viewing mode.</p><ul><li><strong>Walk:</strong> W / A / S / D or arrow up/down + A/D to move; drag anywhere on the scene to turn the camera.</li><li><strong>Mobile:</strong> Move the round joystick with your left thumb; drag on the right side of the screen to look around.</li><li><strong>River cruise:</strong> Enjoy a moving boat-side view of the temples and steps.</li><li><strong>Sunrise / evening:</strong> Change the atmosphere at the top right. Select a ghat to jump directly there.</li></ul><p>The 84-ghat directory follows the traditional Assi-to-Adi Keshav sequence. Shooltankeshwar is a separate southern stop. <a href="https://kashi.gov.in/listing-details/shooltankeshwar-temple" target="_blank" rel="noopener noreferrer">Southern temple reference</a> · <a href="https://kashi.gov.in/listing-details/adi-keshav-ghat" target="_blank" rel="noopener noreferrer">Northern confluence reference</a>.</p><p><strong>Note:</strong> This journey spans Shooltankeshwar to the Ganga–Varuna Sangam through the 84 traditional riverfront ghats. It is a stylised representation, not a geospatial survey or navigation map. Sacred sites are presented respectfully.</p><button id="closeHelp" class="cta">Continue exploring →</button></div></div>
+<script src="../js/ghats-3d-1.js"></script>
+<script type="module" src="../js/ghats-3d-2.js"></script>
+
+</body>
+</html>

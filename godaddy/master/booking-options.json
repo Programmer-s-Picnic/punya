@@ -1,0 +1,43 @@
+{
+  "groups": [
+    {
+      "label": "Kashi package options",
+      "options": [
+        "Kashi Comfort 2-Day Package",
+        "Exclusive Kashi 2-Day Package"
+      ]
+    },
+    {
+      "label": "Uttar Pradesh tours",
+      "options": [
+        "Kashi Tour",
+        "Vindhyachal Tour",
+        "Prayagraj Sangam Tour",
+        "Chitrakoot Tour",
+        "Ayodhya Tour",
+        "Naimisharanya Tour",
+        "Mathura Vrindavan Barsana Tour",
+        "Shukratal Tour",
+        "Agra Tour"
+      ]
+    },
+    {
+      "label": "Sacred arrangements",
+      "options": [
+        "Pooja and Anushthan Planning",
+        "Shraddha and Pind Daan Assistance",
+        "Wedding and Sacred Ceremony Planning",
+        "Custom Pilgrimage Journey",
+        "Family and Group Pilgrimage",
+        "Elderly-Friendly Pilgrimage"
+      ]
+    }
+  ],
+  "hotels": [
+    "Please suggest",
+    "No hotel needed",
+    "Budget",
+    "Comfort",
+    "Premium"
+  ]
+}

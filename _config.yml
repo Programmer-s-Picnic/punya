@@ -1,0 +1,4 @@
+exclude:
+  - godaddy
+  - scripts
+  - PUNYA_SETUP.md

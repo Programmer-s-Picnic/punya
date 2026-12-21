@@ -377,7 +377,7 @@ function switchTab(name){
 async function init(){
  wire();
  try{
-  const response=await fetch('./data/places.json?v=20261025b',{cache:'no-cache'});
+  const response=await fetch('https://cserver.learnwithchampak.live/punya/master/places.json?v=20261025b',{cache:'no-cache'});
   if(!response.ok)throw Error('Location data returned '+response.status);
   const data=await response.json();
   if(!Array.isArray(data.places)||!Array.isArray(data.traditionalGhats)||data.places.length<2)throw Error('Location file is invalid.');
