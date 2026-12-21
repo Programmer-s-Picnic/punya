@@ -3,8 +3,7 @@
 const $=x=>document.getElementById(x);let data=null,active=0;
 const safeUrl=x=>{try{const u=new URL(x,location.href);return ['https:','http:'].includes(u.protocol)||u.pathname.includes('/assets/images/')?u.href:''}catch{return ''}};
 async function load(){
- const res=await fetch('https://cserver.learnwithchampak.live/punya/master/places.json',{cache:'no-store'});if(!res.ok)throw Error('Unable to read published data');
- data=await res.json();active=0;draw();
+ data=await window.PunyaData.master('places');active=0;draw();
 }
 function draw(){
  $('records').replaceChildren();

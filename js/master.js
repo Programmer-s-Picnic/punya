@@ -1,15 +1,10 @@
 /* GoDaddy is the authoritative master-data and transaction host. */
 (()=>{
   'use strict';
-  const base='https://cserver.learnwithchampak.live/punya/';
   const scripts=(document.currentScript.dataset.scripts||'').split(',').filter(Boolean);
   const root=document.body.dataset.root||'./', page=document.body.dataset.page;
-  const request=async name=>{
-    const r=await fetch(base+'master/'+name+'.json',{cache:'no-store',credentials:'omit'});
-    if(!r.ok) throw Error('Master data unavailable');
-    return r.json();
-  };
-  window.Punya={base,request};
+  const request=key=>window.PunyaData.master(key);
+  window.Punya={};
   const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
   const safeUrl=(value,kind)=>{
     const u=new URL(value,location.href);

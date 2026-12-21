@@ -30,38 +30,8 @@
 
     try{
 
-      const response=
-        await fetch(
-          root
-          +
-          "html/includes/"
-          +
-          file
-          +
-          "?v=10",
-          {
-            cache:"no-cache"
-          }
-        );
-
-
-      if(!response.ok){
-
-        throw new Error(
-          response.status
-        );
-
-      }
-
-
-      host.innerHTML=
-        (
-          await response.text()
-        )
-        .replaceAll(
-          "{{ROOT}}",
-          root
-        );
+      const fragment=await window.PunyaData.include(file.replace(/\.html$/,""));
+      host.innerHTML=fragment.replaceAll("{{ROOT}}",root);
 
     }catch(error){
 
@@ -186,7 +156,7 @@
         );
 
 
-      fetch("https://cserver.learnwithchampak.live/punya/master/site.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Settings unavailable");return r.json()}).then(settings=>{
+      window.PunyaData.master("site").then(settings=>{
         if(!/^\d{7,15}$/.test(settings.whatsapp)||!/^\+?\d{7,15}$/.test(settings.phone))throw Error("Invalid contact settings");
         document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a=>{a.href="https://wa.me/"+settings.whatsapp;if(a.textContent.trim().startsWith("WhatsApp +"))a.textContent="WhatsApp "+settings.phone;});
         document.querySelectorAll('a[href^="tel:"]').forEach(a=>{a.href="tel:"+settings.phone;if(a.textContent.trim().startsWith("Call +"))a.textContent="Call "+settings.phone;});

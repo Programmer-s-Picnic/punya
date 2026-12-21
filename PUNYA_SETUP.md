@@ -5,7 +5,8 @@ Runtime master data: https://cserver.learnwithchampak.live/punya/master/
 Transaction API: https://cserver.learnwithchampak.live/punya/api/enquiries.php
 
 ## Repository
-- `html/` contains canonical HTML page templates and shared header/footer.
+- `html/` contains canonical HTML page templates.
+- `includes/` contains shared `header.html` and `footer.html`.
 - `css/` contains stylesheets; `js/` contains scripts (including the 3D experiences).
 - `assets/images/` and other media stay as existing files.
 - Public root and route index files are generated copies, so existing URL paths and SEO remain stable. After editing templates run `python3 scripts/build.py`. The template copies are intended for deployment through the generated public routes, not direct browsing.
@@ -17,7 +18,7 @@ Transaction API: https://cserver.learnwithchampak.live/punya/api/enquiries.php
 1. Back up existing Punya public directory and database. Confirm the target document root for cserver.learnwithchampak.live and inspect any existing Punya files/tables.
 2. Upload only the **contents** of `godaddy/master/` and `godaddy/api/` into the existing public `punya/master/` and `punya/api/` directories, including their .htaccess files. If files already exist, compare them first. Do not upload the repository/database/private folders to the public web root.
 3. Through phpMyAdmin, select the existing Punya database and import `godaddy/database/schema.sql`. Every table is prefixed `punya_`. Inspect any pre-existing same-name tables and verify their schema. Do not drop or overwrite data.
-4. Copy the example PHP config to a private non-web-accessible directory (e.g. /home/ACCOUNT/private/punya-db.php). Set the real DSN, username and password there, using the existing DB account with the minimum necessary grants. Set the PUNYA_DB_CONFIG server environment variable to that absolute path if the default location relative to DOCUMENT_ROOT differs. Do not commit credentials or paste them into the browser JavaScript.
+4. If the server has the existing `database/connection.php` helper, the API reuses its PDO connection. Otherwise copy the example PHP config to a private non-web-accessible directory (e.g. /home/ACCOUNT/private/punya-db.php). Set the real DSN, username and password there, using the existing DB account with the minimum necessary grants. Set the PUNYA_DB_CONFIG server environment variable to that absolute path if the default location relative to DOCUMENT_ROOT differs. Do not commit credentials or paste them into the browser JavaScript.
 5. Confirm PHP 8+, PDO MySQL and mbstring. Confirm HTTPS, Apache mod_headers and .htaccess support; if Options directives are prohibited by hosting, remove that directive and disable directory listing in the hosting panel.
 6. Check public JSON URLs and CORS headers. Restrict production API CORS origins to the actual frontend origins (remove github.io preview when no longer needed). Configure host-level POST rate limits/bot protection before activation; CORS alone does not prevent malicious direct submissions.
 7. Test the API using a controlled synthetic enquiry. Confirm the new record and matching status history in phpMyAdmin; repeat the same request ID and verify no duplicate row. Do not test with real personal details.

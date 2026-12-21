@@ -1,4 +1,4 @@
-const CACHE="punya-yatra-v5";
+const CACHE="punya-yatra-v6";
 const BASE=new URL("./",self.registration.scope).pathname;
 const local=path=>new URL(path,self.registration.scope).pathname;
 const CORE=[
@@ -14,6 +14,10 @@ const CORE=[
   local("css/premium.css"),
   local("css/pages.css"),
   local("css/enhancements.css"),
+  local("js/data-config.js"),
+  local("js/data-source.js"),
+  local("includes/header.html"),
+  local("includes/footer.html"),
   local("js/includes.js"),
   local("js/page-show.js")
 ];

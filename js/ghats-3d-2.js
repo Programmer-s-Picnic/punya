@@ -6,7 +6,7 @@ const THREE=await Promise.any([
 ]);
 const $=s=>document.querySelector(s), clamp=THREE.MathUtils.clamp;
 const compact=matchMedia('(max-width:780px)').matches, reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const zones=await fetch('https://cserver.learnwithchampak.live/punya/master/ghats-zones.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Ghat data unavailable');return r.json()});
+const zones=await window.PunyaData.master('ghats-zones');
 let selected=0,mode='overview',dusk=false,clock=0,cruise=0,dragging=false,startingX=0,startingY=0;
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x9fc4da);scene.fog=new THREE.FogExp2(0xacc9db,.0034);
 const camera=new THREE.PerspectiveCamera(64,innerWidth/innerHeight,.1,1050); camera.position.set(-270,44,-104);

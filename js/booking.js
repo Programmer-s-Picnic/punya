@@ -13,8 +13,8 @@
       pending=pending||crypto.randomUUID();payload.request_id=pending;
       button.disabled=true;follow.hidden=true;status.textContent="Submitting enquiry…";
       try{
-        const r=await fetch(Punya.base+"api/enquiries.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload),credentials:"omit"});
-        const data=await r.json();if(!r.ok||!data.reference)throw Error(data.error||"Unable to submit");
+        const data=await PunyaData.transactions.createEnquiry(payload);
+        if(!data.reference)throw Error("Unable to submit");
         status.textContent="Enquiry received. Reference: "+data.reference+". Your booking is not yet confirmed.";
         const message="Namaste. My Punya Yatra enquiry reference is "+data.reference+". Please confirm availability and quotation.";
         follow.href="https://wa.me/"+Punya.settings.whatsapp+"?text="+encodeURIComponent(message);follow.hidden=false;
