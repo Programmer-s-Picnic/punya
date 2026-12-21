@@ -42,10 +42,21 @@ try {
     if($date!==''&&(!preg_match('/^\d{4}-\d{2}-\d{2}$/',$date)||!checkdate((int)substr($date,5,2),(int)substr($date,8,2),(int)substr($date,0,4))))respond(422,['error'=>'Invalid travel date']);
     $count=$input['travellers']??0;if(!is_int($count)||$count<1||$count>1000)respond(422,['error'=>'Invalid traveller count']);
     $hash=hash('sha256',json_encode([$tour,$name,$phone,$date,$count,$hotel,$pickup],JSON_UNESCAPED_UNICODE));
-    $path=getenv('PUNYA_DB_CONFIG') ?: dirname(rtrim($_SERVER['DOCUMENT_ROOT'],'/')).'/private/punya-db.php';
-    if(!is_file($path)) throw new RuntimeException('Database configuration unavailable');
-    $config=require $path;
-    $db=new PDO($config['dsn'],$config['username'],$config['password'],[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_EMULATE_PREPARES=>false,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);
+    // Reuse the server's existing Punya PDO helper when available.
+    $helper=__DIR__.'/../database/connection.php';
+    if(is_file($helper)){
+        require_once $helper;
+        $db=punya_database_connection();
+        if(!$db instanceof PDO) throw new RuntimeException('Invalid database connection');
+        $db->setAttribute(PDO::ATTR_ERRMODE,PDO::ERRMODE_EXCEPTION);
+        $db->setAttribute(PDO::ATTR_EMULATE_PREPARES,false);
+        $db->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE,PDO::FETCH_ASSOC);
+    }else{
+        $path=getenv('PUNYA_DB_CONFIG') ?: dirname(rtrim($_SERVER['DOCUMENT_ROOT'],'/')).'/private/punya-db.php';
+        if(!is_file($path)) throw new RuntimeException('Database configuration unavailable');
+        $config=require $path;
+        $db=new PDO($config['dsn'],$config['username'],$config['password'],[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_EMULATE_PREPARES=>false,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);
+    }
     $db->beginTransaction();
     $ref='PY-'.strtoupper(bin2hex(random_bytes(8)));
     $stmt=$db->prepare("INSERT INTO punya_enquiries (request_id,reference,service_key,customer_name,customer_phone,travel_date,travellers,hotel_preference,pickup_location,payload_hash) VALUES (?,?,?,?,?,?,?,?,?,?) ON DUPLICATE KEY UPDATE request_id=request_id");
