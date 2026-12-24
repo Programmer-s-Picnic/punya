@@ -1,0 +1,441 @@
+[
+  {
+    "path": "/tours/",
+    "title": "Tours & Tourism",
+    "description": "Discover sacred destinations, cultural journeys and customized group and family travel.",
+    "kind": "tour",
+    "carousel": true,
+    "parent": "/"
+  },
+  {
+    "path": "/tours/destinations/",
+    "title": "Destinations",
+    "description": "Explore destinations with or without a tour package.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/",
+    "title": "Uttar Pradesh",
+    "description": "Explore the spiritual and cultural destinations of Uttar Pradesh.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/kashi/",
+    "title": "Kashi (Varanasi)",
+    "description": "Explore sacred ghats, temple darshan, Ganga Aarti and the heritage of Kashi.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/",
+    "carousel": true
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/vindhyachal/",
+    "title": "Vindhyachal",
+    "description": "Plan a visit to Vindhyavasini Devi and the sacred Trikona pilgrimage.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/prayagraj/",
+    "title": "Prayagraj",
+    "description": "Enquire about Triveni Sangam, temples and pilgrimage arrangements.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/ayodhya/",
+    "title": "Ayodhya",
+    "description": "Plan Ram Janmabhoomi darshan and a spiritual journey along the Sarayu.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/chitrakoot/",
+    "title": "Chitrakoot",
+    "description": "Explore Ram Ghat, Kamadgiri and the Ramayana heritage of Chitrakoot.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/naimisharanya/",
+    "title": "Naimisharanya",
+    "description": "Enquire about sacred tirthas and Vedic heritage sites.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/mathura-vrindavan-barsana/",
+    "title": "Mathura, Vrindavan & Barsana",
+    "description": "Explore Krishna and Radha pilgrimage sites across Braj.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/shukratal/",
+    "title": "Shukratal",
+    "description": "Explore the Bhagavata tradition and Ganga riverfront.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/lucknow/",
+    "title": "Lucknow",
+    "description": "Enquire about local heritage, sightseeing and travel arrangements.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/agra/",
+    "title": "Agra",
+    "description": "Arrange heritage sightseeing and visits to Agra's landmark monuments.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/madhya-pradesh/",
+    "title": "Madhya Pradesh",
+    "description": "Explore Mahakaleshwar, Omkareshwar and other sacred destinations.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/gujarat/",
+    "title": "Gujarat",
+    "description": "Discuss Dwarka, Somnath, heritage and cultural journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/odisha/",
+    "title": "Odisha",
+    "description": "Plan pilgrimage and cultural sightseeing in Odisha.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/jharkhand/",
+    "title": "Jharkhand",
+    "description": "Enquire about Baidyanath Dham and regional destinations.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/maharashtra/",
+    "title": "Maharashtra",
+    "description": "Plan temple, heritage and leisure journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/rajasthan/",
+    "title": "Rajasthan",
+    "description": "Discover royal heritage, sacred sites and desert journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/west-bengal/",
+    "title": "West Bengal",
+    "description": "Explore pilgrimage, cultural and scenic destinations.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/uttarakhand/",
+    "title": "Uttarakhand",
+    "description": "Arrange pilgrimages, Himalayan journeys and scenic retreats.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/himachal-pradesh/",
+    "title": "Himachal Pradesh",
+    "description": "Discuss mountain holidays and temple tours.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/north-east/",
+    "title": "North East India",
+    "description": "Explore varied landscapes and cultural experiences.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/jammu-and-kashmir/",
+    "title": "Jammu & Kashmir",
+    "description": "Enquire about Vaishno Devi, Himalayan sightseeing and family journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/south-india/",
+    "title": "South India",
+    "description": "Explore temples, heritage and scenic destinations across southern India.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/goa/",
+    "title": "Goa",
+    "description": "Plan leisure, coastal and heritage tours.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/nepal/",
+    "title": "Nepal",
+    "description": "Discuss Pashupatinath, Kathmandu and other spiritual and cultural journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/religious/",
+    "title": "Religious Tours",
+    "description": "Discover pilgrimage routes and temple journeys.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/religious/kashi/",
+    "title": "Kashi Pilgrimage",
+    "description": "Plan a customized journey to Kashi.",
+    "kind": "tour",
+    "parent": "/tours/religious/",
+    "carousel": true
+  },
+  {
+    "path": "/tours/religious/char-dham/",
+    "title": "Char Dham",
+    "description": "Discuss a Char Dham itinerary, dates and arrangements.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/jyotirlinga/",
+    "title": "Jyotirlinga Yatra",
+    "description": "Enquire about visits to the twelve Jyotirlinga shrines.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/shakti-peeth/",
+    "title": "Shakti Peeth Yatra",
+    "description": "Enquire about Shakti Peeth pilgrimage routes.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/buddhist-circuit/",
+    "title": "Buddhist Circuit",
+    "description": "Discuss Sarnath, Bodh Gaya, Nalanda and other circuit destinations.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/shirdi-sai-baba/",
+    "title": "Shirdi Sai Baba",
+    "description": "Plan a Shirdi pilgrimage and nearby destinations.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/vaishno-devi/",
+    "title": "Vaishno Devi",
+    "description": "Discuss Katra, pilgrimage arrangements and local travel.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/general/",
+    "title": "General Tours",
+    "description": "Customized cultural, leisure and heritage journeys.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/general/golden-triangle/",
+    "title": "Golden Triangle",
+    "description": "Delhi, Agra and Jaipur travel enquiries.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/rajasthan/",
+    "title": "Rajasthan Tour",
+    "description": "Explore a customized Rajasthan itinerary.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/himachal/",
+    "title": "Himachal Tour",
+    "description": "Discuss Himalayan sightseeing and travel preferences.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/uttarakhand/",
+    "title": "Uttarakhand Tour",
+    "description": "Plan a journey to destinations in Uttarakhand.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/north-east/",
+    "title": "North East Tour",
+    "description": "Discuss destinations, dates and group requirements.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/goa/",
+    "title": "Goa Tour",
+    "description": "Discuss a coastal holiday.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/nepal/",
+    "title": "Nepal Tour",
+    "description": "Discuss a customized Nepal itinerary.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/gujarat/",
+    "title": "Gujarat Tour",
+    "description": "Discuss regional routes and attractions.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/kashmir/",
+    "title": "Kashmir Tour",
+    "description": "Plan a customized Kashmir journey.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/group/",
+    "title": "Group & Customized Tours",
+    "description": "Travel planning for groups with differing interests and needs.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/group/students/",
+    "title": "Student Tours",
+    "description": "Educational visits, sightseeing and group logistics.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/group/pilgrims/",
+    "title": "Pilgrim Groups",
+    "description": "Arrange group spiritual journeys.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/group/corporate/",
+    "title": "Corporate Tours",
+    "description": "Discuss team outings, transfers and stay requirements.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/group/family/",
+    "title": "Family Tours",
+    "description": "Plan a journey suited to your family's preferences.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/group/conference/",
+    "title": "Conference Tours",
+    "description": "Discuss delegate travel, transfers and accommodation.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/packages/",
+    "title": "Tour Packages",
+    "description": "Share your destinations, dates, travellers and preferences; we will discuss suitable options and quotations on WhatsApp.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/custom-tour/",
+    "title": "Custom Tour",
+    "description": "Tell us where you want to travel, how many people are travelling and your preferred dates.",
+    "kind": "tour",
+    "form": true,
+    "parent": "/tours/"
+  },
+  {
+    "path": "/mela/",
+    "title": "Kumbh & Magh Mela",
+    "description": "Discuss pilgrimage, stay and local logistics subject to event dates and availability.",
+    "kind": "tour",
+    "parent": "/"
+  },
+  {
+    "path": "/mela/prayagraj-kumbh/",
+    "title": "Prayagraj Kumbh",
+    "description": "Explore prayagraj kumbh and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/haridwar-kumbh/",
+    "title": "Haridwar Kumbh",
+    "description": "Explore haridwar kumbh and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/ujjain-kumbh/",
+    "title": "Ujjain Kumbh",
+    "description": "Explore ujjain kumbh and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/nashik-kumbh/",
+    "title": "Nashik Kumbh",
+    "description": "Explore nashik kumbh and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/magh-mela/",
+    "title": "Magh Mela",
+    "description": "Explore magh mela and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/accommodation/",
+    "title": "Mela Accommodation",
+    "description": "Explore mela accommodation and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/packages/",
+    "title": "Mela Packages",
+    "description": "Explore mela packages and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/book/tour/",
+    "title": "Tour Booking",
+    "description": "Share your destination, travel dates, travellers and travel preferences.",
+    "kind": "tour",
+    "form": true,
+    "parent": "/book/"
+  }
+]

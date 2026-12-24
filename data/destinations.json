@@ -1,0 +1,178 @@
+[
+  {
+    "path": "/tours/destinations/uttar-pradesh/",
+    "title": "Uttar Pradesh",
+    "description": "Explore the spiritual and cultural destinations of Uttar Pradesh.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/kashi/",
+    "title": "Kashi (Varanasi)",
+    "description": "Explore sacred ghats, temple darshan, Ganga Aarti and the heritage of Kashi.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/",
+    "carousel": true
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/vindhyachal/",
+    "title": "Vindhyachal",
+    "description": "Plan a visit to Vindhyavasini Devi and the sacred Trikona pilgrimage.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/prayagraj/",
+    "title": "Prayagraj",
+    "description": "Enquire about Triveni Sangam, temples and pilgrimage arrangements.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/ayodhya/",
+    "title": "Ayodhya",
+    "description": "Plan Ram Janmabhoomi darshan and a spiritual journey along the Sarayu.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/chitrakoot/",
+    "title": "Chitrakoot",
+    "description": "Explore Ram Ghat, Kamadgiri and the Ramayana heritage of Chitrakoot.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/naimisharanya/",
+    "title": "Naimisharanya",
+    "description": "Enquire about sacred tirthas and Vedic heritage sites.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/mathura-vrindavan-barsana/",
+    "title": "Mathura, Vrindavan & Barsana",
+    "description": "Explore Krishna and Radha pilgrimage sites across Braj.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/shukratal/",
+    "title": "Shukratal",
+    "description": "Explore the Bhagavata tradition and Ganga riverfront.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/lucknow/",
+    "title": "Lucknow",
+    "description": "Enquire about local heritage, sightseeing and travel arrangements.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/agra/",
+    "title": "Agra",
+    "description": "Arrange heritage sightseeing and visits to Agra's landmark monuments.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/madhya-pradesh/",
+    "title": "Madhya Pradesh",
+    "description": "Explore Mahakaleshwar, Omkareshwar and other sacred destinations.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/gujarat/",
+    "title": "Gujarat",
+    "description": "Discuss Dwarka, Somnath, heritage and cultural journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/odisha/",
+    "title": "Odisha",
+    "description": "Plan pilgrimage and cultural sightseeing in Odisha.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/jharkhand/",
+    "title": "Jharkhand",
+    "description": "Enquire about Baidyanath Dham and regional destinations.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/maharashtra/",
+    "title": "Maharashtra",
+    "description": "Plan temple, heritage and leisure journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/rajasthan/",
+    "title": "Rajasthan",
+    "description": "Discover royal heritage, sacred sites and desert journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/west-bengal/",
+    "title": "West Bengal",
+    "description": "Explore pilgrimage, cultural and scenic destinations.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/uttarakhand/",
+    "title": "Uttarakhand",
+    "description": "Arrange pilgrimages, Himalayan journeys and scenic retreats.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/himachal-pradesh/",
+    "title": "Himachal Pradesh",
+    "description": "Discuss mountain holidays and temple tours.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/north-east/",
+    "title": "North East India",
+    "description": "Explore varied landscapes and cultural experiences.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/jammu-and-kashmir/",
+    "title": "Jammu & Kashmir",
+    "description": "Enquire about Vaishno Devi, Himalayan sightseeing and family journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/south-india/",
+    "title": "South India",
+    "description": "Explore temples, heritage and scenic destinations across southern India.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/goa/",
+    "title": "Goa",
+    "description": "Plan leisure, coastal and heritage tours.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/nepal/",
+    "title": "Nepal",
+    "description": "Discuss Pashupatinath, Kathmandu and other spiritual and cultural journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  }
+]

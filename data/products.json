@@ -1,0 +1,142 @@
+[
+  {
+    "path": "/shop/",
+    "title": "Pujan Samagri, Prasad & Gemstones",
+    "description": "Explore religious essentials and request product information, prices and delivery via WhatsApp.",
+    "kind": "product",
+    "parent": "/"
+  },
+  {
+    "path": "/shop/pujan-samagri/",
+    "title": "Pujan Samagri",
+    "description": "Explore pujan samagri and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/"
+  },
+  {
+    "path": "/shop/yagya-samagri/",
+    "title": "Yagya Samagri",
+    "description": "Explore yagya samagri and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/"
+  },
+  {
+    "path": "/shop/havan-samagri/",
+    "title": "Havan Samagri",
+    "description": "Explore havan samagri and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/"
+  },
+  {
+    "path": "/shop/janeu/",
+    "title": "Janeu",
+    "description": "Explore janeu and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/"
+  },
+  {
+    "path": "/shop/gangajal/",
+    "title": "Gangajal",
+    "description": "Explore gangajal and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/"
+  },
+  {
+    "path": "/shop/prasad/",
+    "title": "Prasad",
+    "description": "Enquire about Prasad and delivery options.",
+    "kind": "product",
+    "parent": "/shop/"
+  },
+  {
+    "path": "/shop/prasad/kashi/",
+    "title": "Kashi Prasad",
+    "description": "Explore kashi prasad and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/prasad/"
+  },
+  {
+    "path": "/shop/prasad/ayodhya/",
+    "title": "Ayodhya Prasad",
+    "description": "Explore ayodhya prasad and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/prasad/"
+  },
+  {
+    "path": "/shop/prasad/vrindavan/",
+    "title": "Vrindavan Prasad",
+    "description": "Explore vrindavan prasad and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/prasad/"
+  },
+  {
+    "path": "/shop/gemstones/",
+    "title": "Graha Ratna & Gemstones",
+    "description": "Discuss gemstone availability, specifications and price.",
+    "kind": "product",
+    "parent": "/shop/"
+  },
+  {
+    "path": "/shop/gemstones/ruby/",
+    "title": "Manikya (Ruby)",
+    "description": "Explore manikya (ruby) and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/gemstones/"
+  },
+  {
+    "path": "/shop/gemstones/pearl/",
+    "title": "Moti (Pearl)",
+    "description": "Explore moti (pearl) and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/gemstones/"
+  },
+  {
+    "path": "/shop/gemstones/coral/",
+    "title": "Moonga (Coral)",
+    "description": "Explore moonga (coral) and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/gemstones/"
+  },
+  {
+    "path": "/shop/gemstones/emerald/",
+    "title": "Panna (Emerald)",
+    "description": "Explore panna (emerald) and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/gemstones/"
+  },
+  {
+    "path": "/shop/gemstones/yellow-sapphire/",
+    "title": "Pukhraj (Yellow Sapphire)",
+    "description": "Explore pukhraj (yellow sapphire) and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/gemstones/"
+  },
+  {
+    "path": "/shop/gemstones/diamond/",
+    "title": "Heera (Diamond)",
+    "description": "Explore heera (diamond) and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/gemstones/"
+  },
+  {
+    "path": "/shop/gemstones/blue-sapphire/",
+    "title": "Neelam (Blue Sapphire)",
+    "description": "Explore neelam (blue sapphire) and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/gemstones/"
+  },
+  {
+    "path": "/shop/gemstones/hessonite/",
+    "title": "Gomed (Hessonite)",
+    "description": "Explore gomed (hessonite) and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/gemstones/"
+  },
+  {
+    "path": "/shop/gemstones/cats-eye/",
+    "title": "Lahsuniya (Cat's Eye)",
+    "description": "Explore lahsuniya (cat's eye) and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "product",
+    "parent": "/shop/gemstones/"
+  }
+]

@@ -1,0 +1,1134 @@
+[
+  {
+    "path": "/tours/",
+    "title": "Tours & Tourism",
+    "description": "Discover sacred destinations, cultural journeys and customized group and family travel.",
+    "kind": "tour",
+    "carousel": true,
+    "parent": "/"
+  },
+  {
+    "path": "/tours/destinations/",
+    "title": "Destinations",
+    "description": "Explore destinations with or without a tour package.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/",
+    "title": "Uttar Pradesh",
+    "description": "Explore the spiritual and cultural destinations of Uttar Pradesh.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/kashi/",
+    "title": "Kashi (Varanasi)",
+    "description": "Explore sacred ghats, temple darshan, Ganga Aarti and the heritage of Kashi.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/",
+    "carousel": true
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/vindhyachal/",
+    "title": "Vindhyachal",
+    "description": "Plan a visit to Vindhyavasini Devi and the sacred Trikona pilgrimage.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/prayagraj/",
+    "title": "Prayagraj",
+    "description": "Enquire about Triveni Sangam, temples and pilgrimage arrangements.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/ayodhya/",
+    "title": "Ayodhya",
+    "description": "Plan Ram Janmabhoomi darshan and a spiritual journey along the Sarayu.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/chitrakoot/",
+    "title": "Chitrakoot",
+    "description": "Explore Ram Ghat, Kamadgiri and the Ramayana heritage of Chitrakoot.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/naimisharanya/",
+    "title": "Naimisharanya",
+    "description": "Enquire about sacred tirthas and Vedic heritage sites.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/mathura-vrindavan-barsana/",
+    "title": "Mathura, Vrindavan & Barsana",
+    "description": "Explore Krishna and Radha pilgrimage sites across Braj.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/shukratal/",
+    "title": "Shukratal",
+    "description": "Explore the Bhagavata tradition and Ganga riverfront.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/lucknow/",
+    "title": "Lucknow",
+    "description": "Enquire about local heritage, sightseeing and travel arrangements.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/uttar-pradesh/agra/",
+    "title": "Agra",
+    "description": "Arrange heritage sightseeing and visits to Agra's landmark monuments.",
+    "kind": "tour",
+    "parent": "/tours/destinations/uttar-pradesh/"
+  },
+  {
+    "path": "/tours/destinations/madhya-pradesh/",
+    "title": "Madhya Pradesh",
+    "description": "Explore Mahakaleshwar, Omkareshwar and other sacred destinations.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/gujarat/",
+    "title": "Gujarat",
+    "description": "Discuss Dwarka, Somnath, heritage and cultural journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/odisha/",
+    "title": "Odisha",
+    "description": "Plan pilgrimage and cultural sightseeing in Odisha.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/jharkhand/",
+    "title": "Jharkhand",
+    "description": "Enquire about Baidyanath Dham and regional destinations.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/maharashtra/",
+    "title": "Maharashtra",
+    "description": "Plan temple, heritage and leisure journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/rajasthan/",
+    "title": "Rajasthan",
+    "description": "Discover royal heritage, sacred sites and desert journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/west-bengal/",
+    "title": "West Bengal",
+    "description": "Explore pilgrimage, cultural and scenic destinations.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/uttarakhand/",
+    "title": "Uttarakhand",
+    "description": "Arrange pilgrimages, Himalayan journeys and scenic retreats.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/himachal-pradesh/",
+    "title": "Himachal Pradesh",
+    "description": "Discuss mountain holidays and temple tours.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/north-east/",
+    "title": "North East India",
+    "description": "Explore varied landscapes and cultural experiences.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/jammu-and-kashmir/",
+    "title": "Jammu & Kashmir",
+    "description": "Enquire about Vaishno Devi, Himalayan sightseeing and family journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/south-india/",
+    "title": "South India",
+    "description": "Explore temples, heritage and scenic destinations across southern India.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/goa/",
+    "title": "Goa",
+    "description": "Plan leisure, coastal and heritage tours.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/destinations/nepal/",
+    "title": "Nepal",
+    "description": "Discuss Pashupatinath, Kathmandu and other spiritual and cultural journeys.",
+    "kind": "tour",
+    "parent": "/tours/destinations/"
+  },
+  {
+    "path": "/tours/religious/",
+    "title": "Religious Tours",
+    "description": "Discover pilgrimage routes and temple journeys.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/religious/kashi/",
+    "title": "Kashi Pilgrimage",
+    "description": "Plan a customized journey to Kashi.",
+    "kind": "tour",
+    "parent": "/tours/religious/",
+    "carousel": true
+  },
+  {
+    "path": "/tours/religious/char-dham/",
+    "title": "Char Dham",
+    "description": "Discuss a Char Dham itinerary, dates and arrangements.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/jyotirlinga/",
+    "title": "Jyotirlinga Yatra",
+    "description": "Enquire about visits to the twelve Jyotirlinga shrines.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/shakti-peeth/",
+    "title": "Shakti Peeth Yatra",
+    "description": "Enquire about Shakti Peeth pilgrimage routes.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/buddhist-circuit/",
+    "title": "Buddhist Circuit",
+    "description": "Discuss Sarnath, Bodh Gaya, Nalanda and other circuit destinations.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/shirdi-sai-baba/",
+    "title": "Shirdi Sai Baba",
+    "description": "Plan a Shirdi pilgrimage and nearby destinations.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/religious/vaishno-devi/",
+    "title": "Vaishno Devi",
+    "description": "Discuss Katra, pilgrimage arrangements and local travel.",
+    "kind": "tour",
+    "parent": "/tours/religious/"
+  },
+  {
+    "path": "/tours/general/",
+    "title": "General Tours",
+    "description": "Customized cultural, leisure and heritage journeys.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/general/golden-triangle/",
+    "title": "Golden Triangle",
+    "description": "Delhi, Agra and Jaipur travel enquiries.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/rajasthan/",
+    "title": "Rajasthan Tour",
+    "description": "Explore a customized Rajasthan itinerary.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/himachal/",
+    "title": "Himachal Tour",
+    "description": "Discuss Himalayan sightseeing and travel preferences.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/uttarakhand/",
+    "title": "Uttarakhand Tour",
+    "description": "Plan a journey to destinations in Uttarakhand.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/north-east/",
+    "title": "North East Tour",
+    "description": "Discuss destinations, dates and group requirements.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/goa/",
+    "title": "Goa Tour",
+    "description": "Discuss a coastal holiday.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/nepal/",
+    "title": "Nepal Tour",
+    "description": "Discuss a customized Nepal itinerary.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/gujarat/",
+    "title": "Gujarat Tour",
+    "description": "Discuss regional routes and attractions.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/general/kashmir/",
+    "title": "Kashmir Tour",
+    "description": "Plan a customized Kashmir journey.",
+    "kind": "tour",
+    "parent": "/tours/general/"
+  },
+  {
+    "path": "/tours/group/",
+    "title": "Group & Customized Tours",
+    "description": "Travel planning for groups with differing interests and needs.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/group/students/",
+    "title": "Student Tours",
+    "description": "Educational visits, sightseeing and group logistics.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/group/pilgrims/",
+    "title": "Pilgrim Groups",
+    "description": "Arrange group spiritual journeys.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/group/corporate/",
+    "title": "Corporate Tours",
+    "description": "Discuss team outings, transfers and stay requirements.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/group/family/",
+    "title": "Family Tours",
+    "description": "Plan a journey suited to your family's preferences.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/group/conference/",
+    "title": "Conference Tours",
+    "description": "Discuss delegate travel, transfers and accommodation.",
+    "kind": "tour",
+    "parent": "/tours/group/"
+  },
+  {
+    "path": "/tours/packages/",
+    "title": "Tour Packages",
+    "description": "Share your destinations, dates, travellers and preferences; we will discuss suitable options and quotations on WhatsApp.",
+    "kind": "tour",
+    "parent": "/tours/"
+  },
+  {
+    "path": "/tours/custom-tour/",
+    "title": "Custom Tour",
+    "description": "Tell us where you want to travel, how many people are travelling and your preferred dates.",
+    "kind": "tour",
+    "form": true,
+    "parent": "/tours/"
+  },
+  {
+    "path": "/katha/",
+    "title": "Katha & Mul Paath",
+    "description": "Discuss devotional recitations, Yajman arrangements and Katha logistics.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/katha/ram-katha/",
+    "title": "Shri Ram Katha",
+    "description": "Explore shri ram katha and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/bhagwat-katha/",
+    "title": "Shrimad Bhagwat Katha",
+    "description": "Explore shrimad bhagwat katha and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/devi-bhagwat/",
+    "title": "Devi Bhagwat Katha",
+    "description": "Explore devi bhagwat katha and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/bhaktmaal-katha/",
+    "title": "Bhaktmaal Katha",
+    "description": "Explore bhaktmaal katha and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/shiv-mahapuran/",
+    "title": "Shiv Mahapuran Katha",
+    "description": "Explore shiv mahapuran katha and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/vishnu-puran/",
+    "title": "Vishnu Puran Katha",
+    "description": "Explore vishnu puran katha and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/geeta-paath/",
+    "title": "Geeta Paath",
+    "description": "Explore geeta paath and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/ramcharitmanas/",
+    "title": "Akhand Ramcharitmanas Paath",
+    "description": "Explore akhand ramcharitmanas paath and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/sundarkand/",
+    "title": "Sundarkand Paath",
+    "description": "Explore sundarkand paath and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/durga-saptashati/",
+    "title": "Durga Saptashati Paath",
+    "description": "Explore durga saptashati paath and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/harikirtan/",
+    "title": "Akhand Harikirtan",
+    "description": "Explore akhand harikirtan and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/kathavachak/",
+    "title": "Kathavachak & Vedic Scholars",
+    "description": "Ask about the available Kathavachak and Vedic scholar team.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/yajman-options/",
+    "title": "Yajman Options",
+    "description": "Discuss main Yajman, co-Yajman and online participation.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/logistics/",
+    "title": "Katha Logistics",
+    "description": "Discuss stage, pandal, sound, lights, accommodation and other arrangements.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/samagri-checklist/",
+    "title": "Samagri Checklist",
+    "description": "Request the appropriate Pujan Samagri checklist for your chosen ceremony.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/katha/availability/",
+    "title": "Katha Availability",
+    "description": "Ask the team about dates and availability.",
+    "kind": "ritual",
+    "parent": "/katha/"
+  },
+  {
+    "path": "/anusthan/",
+    "title": "Yagya & Anusthan",
+    "description": "Discuss Vedic ceremonies, Jaap and Havan arrangements.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/anusthan/mahamrityunjaya/",
+    "title": "Mahamrityunjaya Jaap & Yagya",
+    "description": "Explore mahamrityunjaya jaap & yagya and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/shatchandi/",
+    "title": "Shatchandi Mahayagya",
+    "description": "Explore shatchandi mahayagya and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/sahastrachandi/",
+    "title": "Sahastrachandi Mahayagya",
+    "description": "Explore sahastrachandi mahayagya and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/lakshchandi/",
+    "title": "Lakshchandi Yagya",
+    "description": "Explore lakshchandi yagya and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/das-mahavidya/",
+    "title": "Das Mahavidya Anusthan",
+    "description": "Explore das mahavidya anusthan and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/vishnu-mahayagya/",
+    "title": "Vishnu Mahayagya",
+    "description": "Explore vishnu mahayagya and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/rahu-jaap/",
+    "title": "Rahu Jaap",
+    "description": "Explore rahu jaap and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/tripindi-shraddh/",
+    "title": "Tripindi Shraddh",
+    "description": "Explore tripindi shraddh and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/narayani-bali/",
+    "title": "Narayani Bali",
+    "description": "Explore narayani bali and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/rudrabhishek/",
+    "title": "Rudrabhishek",
+    "description": "Explore rudrabhishek and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/samuhik-rudrabhishek/",
+    "title": "Samuhik Rudrabhishek",
+    "description": "Explore samuhik rudrabhishek and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/navagraha-shanti/",
+    "title": "Navagraha Shanti",
+    "description": "Explore navagraha shanti and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/kaal-sarp-shanti/",
+    "title": "Kaal Sarp Shanti",
+    "description": "Explore kaal sarp shanti and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/vastu-shanti/",
+    "title": "Vastu Shanti",
+    "description": "Explore vastu shanti and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/jaap/",
+    "title": "Jaap Anusthan",
+    "description": "Discuss a suitable Jaap, participation, dates and materials.",
+    "kind": "ritual",
+    "parent": "/anusthan/"
+  },
+  {
+    "path": "/anusthan/jaap/gayatri/",
+    "title": "Gayatri Jaap",
+    "description": "Explore gayatri jaap and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/jaap/"
+  },
+  {
+    "path": "/anusthan/jaap/santan-gopal/",
+    "title": "Santan Gopal Jaap",
+    "description": "Explore santan gopal jaap and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/jaap/"
+  },
+  {
+    "path": "/anusthan/jaap/mahalakshmi/",
+    "title": "Mahalakshmi Jaap",
+    "description": "Explore mahalakshmi jaap and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/jaap/"
+  },
+  {
+    "path": "/anusthan/jaap/bagalamukhi/",
+    "title": "Bagalamukhi Jaap",
+    "description": "Explore bagalamukhi jaap and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/jaap/"
+  },
+  {
+    "path": "/anusthan/jaap/other-jaap/",
+    "title": "Other Jaap",
+    "description": "Explore other jaap and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/anusthan/jaap/"
+  },
+  {
+    "path": "/puja/",
+    "title": "Puja & Darshan",
+    "description": "Discuss temple visits, private worship and ceremony arrangements.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/puja/temple-darshan/",
+    "title": "Temple Darshan",
+    "description": "Explore temple darshan and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/puja/"
+  },
+  {
+    "path": "/puja/jyotirlinga/",
+    "title": "Jyotirlinga Darshan",
+    "description": "Explore jyotirlinga darshan and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/puja/"
+  },
+  {
+    "path": "/puja/shakti-peeth/",
+    "title": "Shakti Peeth Darshan",
+    "description": "Explore shakti peeth darshan and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/puja/"
+  },
+  {
+    "path": "/puja/griha-pravesh/",
+    "title": "Griha Pravesh Puja",
+    "description": "Explore griha pravesh puja and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/puja/"
+  },
+  {
+    "path": "/puja/kashi-darshan/",
+    "title": "Kashi Darshan",
+    "description": "Explore kashi darshan and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/puja/",
+    "carousel": true
+  },
+  {
+    "path": "/events/",
+    "title": "Marriage & Events",
+    "description": "Discuss wedding, family and professional event arrangements.",
+    "kind": "event",
+    "parent": "/"
+  },
+  {
+    "path": "/events/destination-wedding/",
+    "title": "Destination Wedding",
+    "description": "Explore destination wedding and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/marriage/",
+    "title": "Marriage Arrangements",
+    "description": "Explore marriage arrangements and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/engagement/",
+    "title": "Engagement",
+    "description": "Explore engagement and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/anniversary/",
+    "title": "Anniversary",
+    "description": "Explore anniversary and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/birthday/",
+    "title": "Birthday",
+    "description": "Explore birthday and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/family-functions/",
+    "title": "Family Functions",
+    "description": "Explore family functions and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/corporate-events/",
+    "title": "Corporate Events",
+    "description": "Explore corporate events and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/conferences/",
+    "title": "Conferences",
+    "description": "Explore conferences and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/venues/",
+    "title": "Venues",
+    "description": "Explore venues and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/decoration/",
+    "title": "Decoration",
+    "description": "Explore decoration and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/catering/",
+    "title": "Catering",
+    "description": "Explore catering and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/photography/",
+    "title": "Photography",
+    "description": "Explore photography and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/events/event-packages/",
+    "title": "Event Packages",
+    "description": "Explore event packages and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "event",
+    "parent": "/events/"
+  },
+  {
+    "path": "/sanskar/",
+    "title": "Sanskar",
+    "description": "Arrange cherished life milestones with traditional ceremonies.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/sanskar/mundan/",
+    "title": "Mundan Sanskar",
+    "description": "Explore mundan sanskar and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/sanskar/"
+  },
+  {
+    "path": "/sanskar/upanayan/",
+    "title": "Upanayan Sanskar",
+    "description": "Explore upanayan sanskar and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/sanskar/"
+  },
+  {
+    "path": "/sanskar/annaprashan/",
+    "title": "Annaprashan Sanskar",
+    "description": "Explore annaprashan sanskar and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/sanskar/"
+  },
+  {
+    "path": "/sanskar/other-sanskar/",
+    "title": "Other Sanskar",
+    "description": "Explore other sanskar and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/sanskar/"
+  },
+  {
+    "path": "/gaya-shraddh/",
+    "title": "Gaya Shraddh & Pind Daan",
+    "description": "Discuss ancestral rites and arrangements in Gaya.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/gaya-shraddh/pind-daan/",
+    "title": "Pind Daan",
+    "description": "Explore pind daan and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/gaya-shraddh/"
+  },
+  {
+    "path": "/gaya-shraddh/tarpan/",
+    "title": "Tarpan",
+    "description": "Explore tarpan and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/gaya-shraddh/"
+  },
+  {
+    "path": "/gaya-shraddh/pitru-paksha/",
+    "title": "Pitru Paksha",
+    "description": "Explore pitru paksha and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/gaya-shraddh/"
+  },
+  {
+    "path": "/gaya-shraddh/packages/",
+    "title": "Gaya Shraddh Packages",
+    "description": "Explore gaya shraddh packages and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/gaya-shraddh/"
+  },
+  {
+    "path": "/navratri/",
+    "title": "Navratri Special",
+    "description": "Explore devotional programmes for Navratri.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/navratri/mata-ki-chowki/",
+    "title": "Mata Ki Chowki",
+    "description": "Explore mata ki chowki and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/navratri/"
+  },
+  {
+    "path": "/navratri/mata-jagran/",
+    "title": "Mata Jagran",
+    "description": "Explore mata jagran and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/navratri/"
+  },
+  {
+    "path": "/navratri/devi-bhagwat/",
+    "title": "Devi Bhagwat",
+    "description": "Explore devi bhagwat and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/navratri/"
+  },
+  {
+    "path": "/navratri/durga-paath/",
+    "title": "Durga Paath",
+    "description": "Explore durga paath and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/navratri/"
+  },
+  {
+    "path": "/navratri/yagya/",
+    "title": "Navratri Yagya",
+    "description": "Explore navratri yagya and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/navratri/"
+  },
+  {
+    "path": "/mela/",
+    "title": "Kumbh & Magh Mela",
+    "description": "Discuss pilgrimage, stay and local logistics subject to event dates and availability.",
+    "kind": "tour",
+    "parent": "/"
+  },
+  {
+    "path": "/mela/prayagraj-kumbh/",
+    "title": "Prayagraj Kumbh",
+    "description": "Explore prayagraj kumbh and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/haridwar-kumbh/",
+    "title": "Haridwar Kumbh",
+    "description": "Explore haridwar kumbh and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/ujjain-kumbh/",
+    "title": "Ujjain Kumbh",
+    "description": "Explore ujjain kumbh and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/nashik-kumbh/",
+    "title": "Nashik Kumbh",
+    "description": "Explore nashik kumbh and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/magh-mela/",
+    "title": "Magh Mela",
+    "description": "Explore magh mela and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/accommodation/",
+    "title": "Mela Accommodation",
+    "description": "Explore mela accommodation and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/mela/packages/",
+    "title": "Mela Packages",
+    "description": "Explore mela packages and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "tour",
+    "parent": "/mela/"
+  },
+  {
+    "path": "/online-puja/",
+    "title": "Online & Worldwide Puja",
+    "description": "Discuss in-person and remote worship arrangements with the team.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/online-puja/services/",
+    "title": "Online Puja Services",
+    "description": "Explore online puja services and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/online-puja/"
+  },
+  {
+    "path": "/online-puja/priest-profiles/",
+    "title": "Priest Profiles",
+    "description": "Explore priest profiles and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/online-puja/"
+  },
+  {
+    "path": "/online-puja/availability/",
+    "title": "Online Puja Availability",
+    "description": "Explore online puja availability and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/online-puja/"
+  },
+  {
+    "path": "/online-puja/worldwide-services/",
+    "title": "Worldwide Puja Services",
+    "description": "Explore worldwide puja services and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/online-puja/"
+  },
+  {
+    "path": "/online-puja/sankalpa/",
+    "title": "Sankalpa",
+    "description": "Discuss the necessary Sankalpa details privately with the team. Do not enter sensitive ritual information on this website.",
+    "kind": "ritual",
+    "parent": "/online-puja/"
+  },
+  {
+    "path": "/online-puja/live/",
+    "title": "Live Ceremonies",
+    "description": "Request the details of your arranged live worship session on WhatsApp.",
+    "kind": "ritual",
+    "parent": "/online-puja/"
+  },
+  {
+    "path": "/online-puja/completed-ceremonies/",
+    "title": "Completed Ceremonies",
+    "description": "Enquire about a previous ceremony or its records.",
+    "kind": "ritual",
+    "parent": "/online-puja/"
+  },
+  {
+    "path": "/travel-services/",
+    "title": "Travel & Hospitality",
+    "description": "Plan hotels, transportation, guide services and experiences.",
+    "kind": "travel",
+    "parent": "/"
+  },
+  {
+    "path": "/travel-services/hotels/",
+    "title": "Hotels & Accommodation",
+    "description": "Explore hotels & accommodation and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "travel",
+    "parent": "/travel-services/"
+  },
+  {
+    "path": "/travel-services/vehicles/",
+    "title": "Vehicles",
+    "description": "Explore vehicles and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "travel",
+    "parent": "/travel-services/"
+  },
+  {
+    "path": "/travel-services/airport-transfers/",
+    "title": "Airport Transfers",
+    "description": "Explore airport transfers and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "travel",
+    "parent": "/travel-services/"
+  },
+  {
+    "path": "/travel-services/railway-station-transfers/",
+    "title": "Railway Station Transfers",
+    "description": "Explore railway station transfers and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "travel",
+    "parent": "/travel-services/"
+  },
+  {
+    "path": "/travel-services/tour-guides/",
+    "title": "Tour Guides",
+    "description": "Explore tour guides and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "travel",
+    "parent": "/travel-services/"
+  },
+  {
+    "path": "/travel-services/boating/",
+    "title": "Boating",
+    "description": "Explore boating and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "travel",
+    "parent": "/travel-services/"
+  },
+  {
+    "path": "/travel-services/ganga-aarti/",
+    "title": "Ganga Aarti",
+    "description": "Explore ganga aarti and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "travel",
+    "parent": "/travel-services/"
+  },
+  {
+    "path": "/travel-services/cruise/",
+    "title": "Cruise",
+    "description": "Explore cruise and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "travel",
+    "parent": "/travel-services/"
+  },
+  {
+    "path": "/travel-services/cruise-accommodation/",
+    "title": "Cruise Accommodation",
+    "description": "Explore cruise accommodation and discuss your requirements with Punya Yatra on WhatsApp.",
+    "kind": "travel",
+    "parent": "/travel-services/"
+  },
+  {
+    "path": "/book/tour/",
+    "title": "Tour Booking",
+    "description": "Share your destination, travel dates, travellers and travel preferences.",
+    "kind": "tour",
+    "form": true,
+    "parent": "/book/"
+  },
+  {
+    "path": "/book/katha/",
+    "title": "Katha Booking",
+    "description": "Share the Katha, preferred dates and event location.",
+    "kind": "ritual",
+    "form": true,
+    "parent": "/book/"
+  },
+  {
+    "path": "/book/anusthan/",
+    "title": "Anusthan Booking",
+    "description": "Discuss the ceremony, preferred date, location and arrangements.",
+    "kind": "ritual",
+    "form": true,
+    "parent": "/book/"
+  },
+  {
+    "path": "/book/event/",
+    "title": "Event Booking",
+    "description": "Tell us the event type, dates, city and expected guests.",
+    "kind": "event",
+    "form": true,
+    "parent": "/book/"
+  },
+  {
+    "path": "/book/sanskar/",
+    "title": "Sanskar Booking",
+    "description": "Share the ceremony, preferred date and location.",
+    "kind": "ritual",
+    "form": true,
+    "parent": "/book/"
+  },
+  {
+    "path": "/book/online-puja/",
+    "title": "Online Puja Booking",
+    "description": "Discuss your preferred ritual, participation and date.",
+    "kind": "ritual",
+    "form": true,
+    "parent": "/book/"
+  },
+  {
+    "path": "/book/travel-service/",
+    "title": "Travel Service Booking",
+    "description": "Describe the transport, hotel, guide, boat or cruise arrangements you need.",
+    "kind": "travel",
+    "form": true,
+    "parent": "/book/"
+  }
+]

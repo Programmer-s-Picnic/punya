@@ -1,0 +1,23 @@
+{
+  "version": "phase1-20261224",
+  "siteName": "Punya Yatra",
+  "siteUrl": "https://punyayatra.in",
+  "whatsapp": {
+    "number": "919335874326",
+    "display": "+91 93358 74326"
+  },
+  "data": {
+    "source": "json",
+    "jsonBase": "/data/",
+    "apiBase": "https://cserver.learnwithchampak.live/punya/api/v1/",
+    "endpoints": {
+      "routes": "routes.json",
+      "categories": "categories.json",
+      "destinations": "destinations.json",
+      "tours": "tours.json",
+      "services": "services.json",
+      "products": "products.json",
+      "packages": "packages.json"
+    }
+  }
+}

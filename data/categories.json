@@ -1,0 +1,103 @@
+[
+  {
+    "path": "/tours/",
+    "title": "Tours & Tourism",
+    "description": "Discover sacred destinations, cultural journeys and customized group and family travel.",
+    "kind": "tour",
+    "carousel": true,
+    "parent": "/"
+  },
+  {
+    "path": "/katha/",
+    "title": "Katha & Mul Paath",
+    "description": "Discuss devotional recitations, Yajman arrangements and Katha logistics.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/anusthan/",
+    "title": "Yagya & Anusthan",
+    "description": "Discuss Vedic ceremonies, Jaap and Havan arrangements.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/puja/",
+    "title": "Puja & Darshan",
+    "description": "Discuss temple visits, private worship and ceremony arrangements.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/events/",
+    "title": "Marriage & Events",
+    "description": "Discuss wedding, family and professional event arrangements.",
+    "kind": "event",
+    "parent": "/"
+  },
+  {
+    "path": "/sanskar/",
+    "title": "Sanskar",
+    "description": "Arrange cherished life milestones with traditional ceremonies.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/gaya-shraddh/",
+    "title": "Gaya Shraddh & Pind Daan",
+    "description": "Discuss ancestral rites and arrangements in Gaya.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/navratri/",
+    "title": "Navratri Special",
+    "description": "Explore devotional programmes for Navratri.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/mela/",
+    "title": "Kumbh & Magh Mela",
+    "description": "Discuss pilgrimage, stay and local logistics subject to event dates and availability.",
+    "kind": "tour",
+    "parent": "/"
+  },
+  {
+    "path": "/online-puja/",
+    "title": "Online & Worldwide Puja",
+    "description": "Discuss in-person and remote worship arrangements with the team.",
+    "kind": "ritual",
+    "parent": "/"
+  },
+  {
+    "path": "/travel-services/",
+    "title": "Travel & Hospitality",
+    "description": "Plan hotels, transportation, guide services and experiences.",
+    "kind": "travel",
+    "parent": "/"
+  },
+  {
+    "path": "/shop/",
+    "title": "Pujan Samagri, Prasad & Gemstones",
+    "description": "Explore religious essentials and request product information, prices and delivery via WhatsApp.",
+    "kind": "product",
+    "parent": "/"
+  },
+  {
+    "path": "/stories/",
+    "title": "Kashi Stories",
+    "description": "Explore the spiritual and cultural heritage of Kashi.",
+    "kind": "story",
+    "parent": "/",
+    "carousel": true
+  },
+  {
+    "path": "/gallery/",
+    "title": "Photo Gallery",
+    "description": "A glimpse of sacred Kashi and Punya Yatra's experiences.",
+    "kind": "gallery",
+    "parent": "/",
+    "carousel": true
+  }
+]
