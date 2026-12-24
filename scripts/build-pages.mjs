@@ -8,7 +8,7 @@ function escapeHTML(s){return String(s??"").replaceAll("&","&amp;").replaceAll('
 function waURL(cfg, title, path){const text=`Namaste Punya Yatra,\nI would like to enquire about ${title}.\nPage: ${cfg.siteUrl}${path}`;return `https://wa.me/${cfg.whatsapp.number}?text=${encodeURIComponent(text)}`}
 function navLink(path,title,cls=""){return `<a${cls?` class="${cls}"`:""} href="${escapeHTML(path)}">${escapeHTML(title)}</a>`}
 function chat(cfg,route,label="Enquire on WhatsApp",cls="btn wa-btn"){return `<a class="${cls}" target="_blank" rel="noopener noreferrer" href="${escapeHTML(waURL(cfg,route.title,route.path))}">${escapeHTML(label)}</a>`}
-function detailsURL(route){const k={tour:"tour",ritual:"anusthan",event:"event",travel:"travel-service"}[route.kind];return `/book/${k?k+"/":""}?topic=${encodeURIComponent(route.title)}`}
+function detailsURL(r){let k={tour:"tour",ritual:"anusthan",event:"event",travel:"travel-service"}[r.kind];if(r.path.startsWith("/katha/"))k="katha";else if(r.path.startsWith("/sanskar/"))k="sanskar";else if(r.path.startsWith("/online-puja/"))k="online-puja";if(r.kind==="product")return `/shop/product/?topic=${encodeURIComponent(r.title)}`;return `/book/${k?k+"/":""}?topic=${encodeURIComponent(r.title)}`}
 function fillTemplate(html,cfg,route){return html.replaceAll("{{WHATSAPP}}",escapeHTML(waURL(cfg,route.title,route.path))).replaceAll("{{PHONE}}",escapeHTML(cfg.whatsapp.display))}
 function renderForm(r,cfg){
  const kind=r.kind, location=kind==="product"?"Delivery city / country":kind==="tour"||kind==="travel"?"Destination / pickup city":"Location / city", count=kind==="product"?"Items & quantities":kind==="tour"||kind==="travel"?"Travellers":kind==="event"?"Expected guests":"Participants (if applicable)";
@@ -53,7 +53,7 @@ function routeMain(r,routes,cfg,templates){
  if(r.kind==="gallery"&&(r.path==="/gallery/"||r.path==="/gallery/kashi/")){
    html+=`<section class="section wrap page-body"><h2>Kashi in photographs</h2><div class="feature-grid">${[["temple.jpeg","Sacred Kashi"],["river.jpeg","By the sacred Ganga"],["heritage.jpeg","Timeless Varanasi"],["night.jpeg","Kashi after dusk"],["ganga.jpeg","The Ganga riverfront"]].map(([img,t])=>`<article class="tile"><img src="/media/${img}" alt="${escapeHTML(t)}" loading="lazy"><div class="in"><h3>${escapeHTML(t)}</h3></div></article>`).join("")}</div></section>`
  }
- if(children.length)html+=directory(children,cfg,r.kind==="account"?"Customer support topics":"Explore "+r.title);
+ if(children.length&&!r.form)html+=directory(children,cfg,r.kind==="account"?"Customer support topics":"Explore "+r.title);
  if(r.form||r.kind==="contact"||r.kind==="booking"&&!children.length){
    html+=`<section class="section wrap page-body"><div class="contact-panel"><div class="info-card"><h2>Connect with our team</h2><p>WhatsApp number</p><p class="phone-number">${escapeHTML(cfg.whatsapp.display)}</p><ul>${arrangementList(r.kind).map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ul>${chat(cfg,r,"Open WhatsApp")}</div>${renderForm(r,cfg)}</div></section>`
  }else if(!children.length&&!["info","story","gallery"].includes(r.kind)){
@@ -61,6 +61,7 @@ function routeMain(r,routes,cfg,templates){
  }else if((r.kind==="story"||r.kind==="gallery")&&!children.length&&r.path!=="/gallery/kashi/"){
    html+=`<section class="section wrap page-body"><div class="info-card"><h2>${r.kind==="gallery"?"View service photographs":"Discover Kashi"}</h2><p>${r.kind==="gallery"?"Ask our team for photographs and videos relevant to the service you are considering.":"Explore the sacred city's destinations and discuss a customized visit."}</p><div class="actions">${navLink("/gallery/kashi/","Kashi photo gallery","btn out")}${chat(cfg,r)}</div></div></section>`
  }
+ if(children.length&&r.form)html+=directory(children,cfg,r.kind==="account"?"Customer support topics":"Explore "+r.title);
  return html;
 }
 function renderPage(r,routes,cfg,templates){
