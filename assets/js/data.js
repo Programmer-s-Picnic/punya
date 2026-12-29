@@ -12,6 +12,6 @@
   if(!cache.has(url))cache.set(url,json(url).catch(e=>{cache.delete(url);throw e;}));
   return cache.get(url);
  }
- const api={getConfiguration,getRoutes:()=>read('routes'),getCategories:()=>read('categories'),getDestinations:()=>read('destinations'),getTours:()=>read('tours'),getServices:()=>read('services'),getProducts:()=>read('products'),getPackages:()=>read('packages')};
+ const api={getConfiguration,getRoutes:()=>read('routes'),getCategories:()=>read('categories'),getDestinations:()=>read('destinations'),getTours:()=>read('tours'),getServices:()=>read('services'),getProducts:()=>read('products'),getPackages:()=>read('packages'),getVaranasi:()=>read('varanasi')};
  window.PunyaData=Object.freeze(api);
 })();

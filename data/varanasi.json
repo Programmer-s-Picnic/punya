@@ -1,0 +1,682 @@
+{
+  "categories": [
+    {
+      "id": "temples",
+      "title": "Temples & Darshan",
+      "description": "Explore sacred shrines and plan darshan.",
+      "image": "/media/temple.jpeg"
+    },
+    {
+      "id": "ghats",
+      "title": "Ghats of Kashi",
+      "description": "Discover life along the sacred river.",
+      "image": "/media/heritage.jpeg"
+    },
+    {
+      "id": "ganga-aarti",
+      "title": "Ganga Aarti",
+      "description": "Plan an evening by the Ganga.",
+      "image": "/media/night.jpeg"
+    },
+    {
+      "id": "boat-rides",
+      "title": "Boat Journeys",
+      "description": "See the riverfront from the water.",
+      "image": "/media/river.jpeg"
+    },
+    {
+      "id": "heritage-walks",
+      "title": "Heritage Walks",
+      "description": "Explore the old city and cultural landmarks.",
+      "image": "/media/heritage.jpeg"
+    },
+    {
+      "id": "pooja",
+      "title": "Pooja & Anushthan",
+      "description": "Discuss spiritual ceremonies and arrangements.",
+      "image": "/media/temple.jpeg"
+    },
+    {
+      "id": "food-and-shopping",
+      "title": "Food & Handicrafts",
+      "description": "Discover Banarasi flavours, textiles and markets.",
+      "image": null
+    },
+    {
+      "id": "nearby-destinations",
+      "title": "Nearby Destinations",
+      "description": "Extend your journey beyond Kashi.",
+      "image": null
+    },
+    {
+      "id": "festivals",
+      "title": "Festivals of Kashi",
+      "description": "Experience the city during its sacred celebrations.",
+      "image": "/media/night.jpeg"
+    },
+    {
+      "id": "panchkoshi-yatra",
+      "title": "Panchkoshi Yatra",
+      "description": "Discover the traditional pilgrimage route around Kashi.",
+      "image": null
+    }
+  ],
+  "places": [
+    {
+      "id": "kashi-vishwanath",
+      "title": "Shri Kashi Vishwanath Temple",
+      "category": "temples",
+      "description": "A Jyotirlinga shrine dedicated to Lord Shiva. Discuss darshan and corridor access.",
+      "mapQuery": "Kashi Vishwanath Temple, Varanasi, India",
+      "source": "https://varanasi.nic.in/tourist-place/shri-kashi-vishwanath-temple/",
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "annapurna",
+      "title": "Annapurna Temple",
+      "category": "temples",
+      "description": "A shrine associated with Goddess Annapurna and the tradition of nourishment.",
+      "mapQuery": "Annapurna Devi Mandir, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "kaal-bhairav",
+      "title": "Kaal Bhairav Temple",
+      "category": "temples",
+      "description": "A revered shrine dedicated to Kaal Bhairav.",
+      "mapQuery": "Kaal Bhairav Temple, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "sankat-mochan",
+      "title": "Sankat Mochan Temple",
+      "category": "temples",
+      "description": "A popular Hanuman temple in southern Varanasi.",
+      "mapQuery": "Sankat Mochan Hanuman Temple, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "durga-kund",
+      "title": "Durga Kund Temple",
+      "category": "temples",
+      "description": "A temple dedicated to Goddess Durga near Durga Kund.",
+      "mapQuery": "Durga Kund Temple, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "tulsi-manas",
+      "title": "Tulsi Manas Temple",
+      "category": "temples",
+      "description": "Explore a temple associated with the devotional tradition of the Ramcharitmanas.",
+      "mapQuery": "Tulsi Manas Mandir, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "new-vishwanath",
+      "title": "New Vishwanath Temple",
+      "category": "temples",
+      "description": "Visit the Shiva temple on the Banaras Hindu University campus.",
+      "mapQuery": "New Vishwanath Temple BHU, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "assi",
+      "title": "Assi Ghat",
+      "category": "ghats",
+      "description": "A popular riverfront stop for a morning experience.",
+      "mapQuery": "Assi Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "dashashwamedh",
+      "title": "Dashashwamedh Ghat",
+      "category": "ghats",
+      "description": "A central riverfront landmark and a popular location for the evening Aarti.",
+      "mapQuery": "Dashashwamedh Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "manikarnika",
+      "title": "Manikarnika Ghat",
+      "category": "ghats",
+      "description": "A sacred cremation ghat. Observe customary privacy and photography restrictions.",
+      "mapQuery": "Manikarnika Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "harishchandra",
+      "title": "Harishchandra Ghat",
+      "category": "ghats",
+      "description": "A sacred cremation ghat; visitors should respect rituals and privacy.",
+      "mapQuery": "Harishchandra Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "panchganga",
+      "title": "Panchganga Ghat",
+      "category": "ghats",
+      "description": "Explore one of the historic riverfront ghats.",
+      "mapQuery": "Panchganga Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "namo",
+      "title": "Namo Ghat",
+      "category": "ghats",
+      "description": "Visit a prominent contemporary riverfront space.",
+      "mapQuery": "Namo Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "aarti",
+      "title": "Evening Ganga Aarti",
+      "category": "ganga-aarti",
+      "description": "Discuss preferred viewing arrangements; ceremony schedule and access can vary.",
+      "mapQuery": "Dashashwamedh Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "subah",
+      "title": "Subah-e-Banaras",
+      "category": "ganga-aarti",
+      "description": "Discover the morning devotional and cultural experience at Assi Ghat.",
+      "mapQuery": "Assi Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "sunrise-boat",
+      "title": "Sunrise Boat Ride",
+      "category": "boat-rides",
+      "description": "Explore the ghats from the river, subject to weather, river conditions and permissions.",
+      "mapQuery": "Assi Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "evening-boat",
+      "title": "Evening Boat Experience",
+      "category": "boat-rides",
+      "description": "Discuss river sightseeing and Aarti viewing options. Boarding location to be confirmed.",
+      "mapQuery": "Dashashwamedh Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "old-city",
+      "title": "Old City Heritage Walk",
+      "category": "heritage-walks",
+      "description": "Walk through lanes and traditional neighbourhoods with a local guide.",
+      "mapQuery": "Godowlia, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "ramnagar",
+      "title": "Ramnagar Fort",
+      "category": "heritage-walks",
+      "description": "Explore the riverside fort and its museum collection. Confirm opening before travelling.",
+      "mapQuery": "Ramnagar Fort, Varanasi, India",
+      "source": "https://varanasi.nic.in/adventures/",
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "kabir-math",
+      "title": "Kabir Math",
+      "category": "heritage-walks",
+      "description": "Discover the devotional heritage associated with Sant Kabir.",
+      "mapQuery": "Kabir Chaura Math, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "bhu",
+      "title": "Banaras Hindu University",
+      "category": "heritage-walks",
+      "description": "Explore the educational and cultural heritage of the university campus.",
+      "mapQuery": "Banaras Hindu University, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "bharat-kala",
+      "title": "Bharat Kala Bhavan",
+      "category": "heritage-walks",
+      "description": "Discuss a visit to the university museum, subject to access and opening days.",
+      "mapQuery": "Bharat Kala Bhavan, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "rudrabhishek",
+      "title": "Rudrabhishek",
+      "category": "pooja",
+      "description": "Discuss a Shiva worship ceremony; details and venue require confirmation.",
+      "mapQuery": null,
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "havan",
+      "title": "Havan and Anushthan",
+      "category": "pooja",
+      "description": "Enquire about priest, materials, venue and ceremony arrangements.",
+      "mapQuery": null,
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "breakfast",
+      "title": "Banarasi Breakfast",
+      "category": "food-and-shopping",
+      "description": "Explore kachori, sabzi, jalebi and other local favourites with dietary preferences in mind.",
+      "mapQuery": "Godowlia, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "silk",
+      "title": "Banarasi Silk & Weaving",
+      "category": "food-and-shopping",
+      "description": "Discover traditional textiles and discuss a weaving or shopping visit.",
+      "mapQuery": "Madanpura, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "food-walk",
+      "title": "Banarasi Food Walk",
+      "category": "food-and-shopping",
+      "description": "Explore local snacks, sweets and paan with a guide.",
+      "mapQuery": "Godowlia, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "sarnath",
+      "title": "Sarnath",
+      "category": "nearby-destinations",
+      "description": "Visit the Buddhist heritage area associated with the Buddha’s first teaching.",
+      "mapQuery": "Dhamek Stupa, Sarnath, Varanasi, India",
+      "source": "https://varanasi.nic.in/tourist-place/sarnath/",
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "chunar",
+      "title": "Chunar Fort",
+      "category": "nearby-destinations",
+      "description": "Explore a historic fort overlooking the Ganga.",
+      "mapQuery": "Chunar Fort, Mirzapur, India",
+      "source": "https://varanasi.nic.in/adventures/",
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "vindhyachal",
+      "title": "Vindhyachal",
+      "category": "nearby-destinations",
+      "description": "Plan a pilgrimage to Vindhyavasini Devi and associated shrines.",
+      "mapQuery": "Vindhyavasini Devi Temple, Vindhyachal, India",
+      "source": "https://varanasi.nic.in/adventures/",
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "prayagraj",
+      "title": "Prayagraj",
+      "category": "nearby-destinations",
+      "description": "Extend your pilgrimage to Triveni Sangam.",
+      "mapQuery": "Triveni Sangam, Prayagraj, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "ayodhya",
+      "title": "Ayodhya",
+      "category": "nearby-destinations",
+      "description": "Discuss a separate pilgrimage extension to Ayodhya.",
+      "mapQuery": "Shri Ram Janmabhoomi Temple, Ayodhya, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "dev-deepawali",
+      "title": "Dev Deepawali",
+      "category": "festivals",
+      "description": "Experience the festival of lamps along the ghats. Confirm date and arrangements.",
+      "mapQuery": "Dashashwamedh Ghat, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "mahashivratri",
+      "title": "Maha Shivaratri",
+      "category": "festivals",
+      "description": "Plan a Shiva pilgrimage during the festival, with crowd and access arrangements in mind.",
+      "mapQuery": "Kashi Vishwanath Temple, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "panchkoshi",
+      "title": "Panchkoshi Parikrama",
+      "category": "panchkoshi-yatra",
+      "description": "Discuss the traditional circumambulatory pilgrimage, pace, stops and accommodation with our team.",
+      "mapQuery": "Panchkoshi Yatra, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "kardameshwar",
+      "title": "Kardameshwar Mahadev",
+      "category": "panchkoshi-yatra",
+      "description": "A shrine visited on the traditional Panchkoshi route.",
+      "mapQuery": "Kardameshwar Mahadev Temple, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "bhimchandi",
+      "title": "Bhimchandi Devi",
+      "category": "panchkoshi-yatra",
+      "description": "A traditional Panchkoshi pilgrimage stop.",
+      "mapQuery": "Bhimchandi Devi Temple, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "rameshwar",
+      "title": "Rameshwar Mahadev",
+      "category": "panchkoshi-yatra",
+      "description": "Discuss a visit to this traditional pilgrimage stop.",
+      "mapQuery": "Rameshwar Mahadev Temple, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "shivpur",
+      "title": "Shivpur",
+      "category": "panchkoshi-yatra",
+      "description": "A traditional stop on the Panchkoshi pilgrimage.",
+      "mapQuery": "Panch Pandav Temple, Shivpur, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    },
+    {
+      "id": "kapildhara",
+      "title": "Kapildhara",
+      "category": "panchkoshi-yatra",
+      "description": "A traditional stop on the Panchkoshi pilgrimage.",
+      "mapQuery": "Kapildhara, Varanasi, India",
+      "source": null,
+      "visiting": "Confirm access, opening dates and any local restrictions before departure."
+    }
+  ],
+  "packages": [
+    {
+      "id": "one-day",
+      "title": "Kashi Darshan",
+      "duration": "1 day",
+      "days": "1",
+      "image": "/media/temple.jpeg",
+      "description": "A focused introduction to Kashi’s sacred shrines and riverfront.",
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "stops": [
+            "kashi-vishwanath",
+            "annapurna",
+            "kaal-bhairav",
+            "dashashwamedh",
+            "aarti"
+          ]
+        }
+      ],
+      "inclusions": [
+        "An itinerary discussed with the team",
+        "Guidance on arranging visits and local transport",
+        "An itemised quotation before confirmation"
+      ],
+      "optional": [
+        "Accommodation",
+        "Vehicle and guide",
+        "Boat ride and ceremony arrangements, as applicable"
+      ]
+    },
+    {
+      "id": "two-days",
+      "title": "Complete Kashi",
+      "duration": "2 days",
+      "days": "2",
+      "image": "/media/river.jpeg",
+      "description": "Darshan, sunrise on the river, old city lanes and cultural landmarks.",
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "stops": [
+            "kashi-vishwanath",
+            "annapurna",
+            "kaal-bhairav",
+            "aarti"
+          ]
+        },
+        {
+          "day": "Day 2",
+          "stops": [
+            "sunrise-boat",
+            "assi",
+            "sankat-mochan",
+            "durga-kund",
+            "tulsi-manas",
+            "old-city"
+          ]
+        }
+      ],
+      "inclusions": [
+        "An itinerary discussed with the team",
+        "Guidance on arranging visits and local transport",
+        "An itemised quotation before confirmation"
+      ],
+      "optional": [
+        "Accommodation",
+        "Vehicle and guide",
+        "Boat ride and ceremony arrangements, as applicable"
+      ]
+    },
+    {
+      "id": "three-days",
+      "title": "Varanasi & Sarnath",
+      "duration": "3 days",
+      "days": "3",
+      "image": "/media/heritage.jpeg",
+      "description": "A combination of the spiritual city and Buddhist heritage.",
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "stops": [
+            "kashi-vishwanath",
+            "kaal-bhairav",
+            "aarti"
+          ]
+        },
+        {
+          "day": "Day 2",
+          "stops": [
+            "sunrise-boat",
+            "assi",
+            "sankat-mochan",
+            "old-city"
+          ]
+        },
+        {
+          "day": "Day 3",
+          "stops": [
+            "sarnath",
+            "bhu"
+          ]
+        }
+      ],
+      "inclusions": [
+        "An itinerary discussed with the team",
+        "Guidance on arranging visits and local transport",
+        "An itemised quotation before confirmation"
+      ],
+      "optional": [
+        "Accommodation",
+        "Vehicle and guide",
+        "Boat ride and ceremony arrangements, as applicable"
+      ]
+    },
+    {
+      "id": "extended-pilgrimage",
+      "title": "Extended Pilgrimage",
+      "duration": "4–5 days",
+      "days": "5",
+      "image": "/media/ganga.jpeg",
+      "description": "A flexible Kashi journey with selected regional pilgrimages.",
+      "itinerary": [
+        {
+          "day": "Days 1–2",
+          "stops": [
+            "kashi-vishwanath",
+            "aarti",
+            "sunrise-boat",
+            "old-city"
+          ]
+        },
+        {
+          "day": "Day 3",
+          "stops": [
+            "sarnath",
+            "vindhyachal"
+          ]
+        },
+        {
+          "day": "Days 4–5 (choose extension)",
+          "stops": [
+            "prayagraj",
+            "ayodhya"
+          ]
+        }
+      ],
+      "inclusions": [
+        "An itinerary discussed with the team",
+        "Guidance on arranging visits and local transport",
+        "An itemised quotation before confirmation"
+      ],
+      "optional": [
+        "Accommodation",
+        "Vehicle and guide",
+        "Boat ride and ceremony arrangements, as applicable"
+      ]
+    },
+    {
+      "id": "panchkoshi",
+      "title": "Kashi Panchkoshi Yatra",
+      "duration": "Flexible duration",
+      "days": "5+",
+      "image": "/media/temple.jpeg",
+      "description": "A traditional pilgrimage with a pace tailored to your group.",
+      "itinerary": [
+        {
+          "day": "Traditional stops (schedule to be agreed)",
+          "stops": [
+            "kardameshwar",
+            "bhimchandi",
+            "rameshwar",
+            "shivpur",
+            "kapildhara"
+          ]
+        }
+      ],
+      "inclusions": [
+        "An itinerary discussed with the team",
+        "Guidance on arranging visits and local transport",
+        "An itemised quotation before confirmation"
+      ],
+      "optional": [
+        "Accommodation",
+        "Vehicle and guide",
+        "Boat ride and ceremony arrangements, as applicable"
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/media/river.jpeg",
+      "title": "By the sacred Ganga",
+      "category": "River"
+    },
+    {
+      "image": "/media/night.jpeg",
+      "title": "Kashi after dusk",
+      "category": "Evening"
+    },
+    {
+      "image": "/media/temple.jpeg",
+      "title": "Sacred Kashi",
+      "category": "Temples"
+    },
+    {
+      "image": "/media/heritage.jpeg",
+      "title": "Timeless Varanasi",
+      "category": "Heritage"
+    },
+    {
+      "image": "/media/ganga.jpeg",
+      "title": "Ganga riverfront",
+      "category": "River"
+    }
+  ],
+  "services": [
+    {
+      "title": "Hotels",
+      "path": "/travel-services/hotels/"
+    },
+    {
+      "title": "Vehicle arrangements",
+      "path": "/travel-services/vehicles/"
+    },
+    {
+      "title": "Boat booking",
+      "path": "/travel-services/boating/"
+    },
+    {
+      "title": "Tour guides",
+      "path": "/travel-services/tour-guides/"
+    },
+    {
+      "title": "Pooja & Darshan",
+      "path": "/puja/"
+    },
+    {
+      "title": "Airport / railway transfers",
+      "path": "/travel-services/airport-transfers/"
+    },
+    {
+      "title": "Railway station transfers",
+      "path": "/travel-services/railway-station-transfers/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Varanasi district – tourist places",
+      "url": "https://varanasi.nic.in/tourist-places/"
+    },
+    {
+      "title": "Varanasi district – excursions",
+      "url": "https://varanasi.nic.in/adventures/"
+    }
+  ]
+}

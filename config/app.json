@@ -17,7 +17,8 @@
       "tours": "tours.json",
       "services": "services.json",
       "products": "products.json",
-      "packages": "packages.json"
+      "packages": "packages.json",
+      "varanasi": "varanasi.json"
     }
   }
 }

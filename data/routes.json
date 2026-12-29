@@ -1878,5 +1878,540 @@
     "description": "This module requires the authenticated administration backend; no administrative data is available here.",
     "kind": "admin",
     "parent": "/admin/"
+  },
+  {
+    "path": "/varanasi-tour/",
+    "title": "Varanasi Tours",
+    "description": "Explore Kashi, tour ideas, sacred places and tailor-made journeys.",
+    "kind": "tour",
+    "parent": "/",
+    "varanasiView": "home"
+  },
+  {
+    "path": "/varanasi-tour/packages/",
+    "title": "Varanasi Tour Packages",
+    "description": "Choose a suggested itinerary and request a quotation.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "packages"
+  },
+  {
+    "path": "/varanasi-tour/map/",
+    "title": "Explore Kashi on the Map",
+    "description": "Find places and add them to your customised tour.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "map"
+  },
+  {
+    "path": "/varanasi-tour/gallery/",
+    "title": "Varanasi Photo Gallery",
+    "description": "Explore Kashi in photographs.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "gallery"
+  },
+  {
+    "path": "/varanasi-tour/customize/",
+    "title": "Customise Your Varanasi Tour",
+    "description": "Prepare a personal travel enquiry on WhatsApp.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "customize"
+  },
+  {
+    "path": "/varanasi-tour/temples/",
+    "title": "Temples & Darshan",
+    "description": "Explore sacred shrines and plan darshan.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "temples"
+  },
+  {
+    "path": "/varanasi-tour/ghats/",
+    "title": "Ghats of Kashi",
+    "description": "Discover life along the sacred river.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "ghats"
+  },
+  {
+    "path": "/varanasi-tour/ganga-aarti/",
+    "title": "Ganga Aarti",
+    "description": "Plan an evening by the Ganga.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "ganga-aarti"
+  },
+  {
+    "path": "/varanasi-tour/boat-rides/",
+    "title": "Boat Journeys",
+    "description": "See the riverfront from the water.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "boat-rides"
+  },
+  {
+    "path": "/varanasi-tour/heritage-walks/",
+    "title": "Heritage Walks",
+    "description": "Explore the old city and cultural landmarks.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "heritage-walks"
+  },
+  {
+    "path": "/varanasi-tour/pooja/",
+    "title": "Pooja & Anushthan",
+    "description": "Discuss spiritual ceremonies and arrangements.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "pooja"
+  },
+  {
+    "path": "/varanasi-tour/food-and-shopping/",
+    "title": "Food & Handicrafts",
+    "description": "Discover Banarasi flavours, textiles and markets.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "food-and-shopping"
+  },
+  {
+    "path": "/varanasi-tour/nearby-destinations/",
+    "title": "Nearby Destinations",
+    "description": "Extend your journey beyond Kashi.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "nearby-destinations"
+  },
+  {
+    "path": "/varanasi-tour/festivals/",
+    "title": "Festivals of Kashi",
+    "description": "Experience the city during its sacred celebrations.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "festivals"
+  },
+  {
+    "path": "/varanasi-tour/panchkoshi-yatra/",
+    "title": "Panchkoshi Yatra",
+    "description": "Discover the traditional pilgrimage route around Kashi.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/",
+    "varanasiView": "category",
+    "categoryId": "panchkoshi-yatra"
+  },
+  {
+    "path": "/varanasi-tour/temples/kashi-vishwanath/",
+    "title": "Shri Kashi Vishwanath Temple",
+    "description": "A Jyotirlinga shrine dedicated to Lord Shiva. Discuss darshan and corridor access.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/temples/",
+    "varanasiView": "place",
+    "placeId": "kashi-vishwanath"
+  },
+  {
+    "path": "/varanasi-tour/temples/annapurna/",
+    "title": "Annapurna Temple",
+    "description": "A shrine associated with Goddess Annapurna and the tradition of nourishment.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/temples/",
+    "varanasiView": "place",
+    "placeId": "annapurna"
+  },
+  {
+    "path": "/varanasi-tour/temples/kaal-bhairav/",
+    "title": "Kaal Bhairav Temple",
+    "description": "A revered shrine dedicated to Kaal Bhairav.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/temples/",
+    "varanasiView": "place",
+    "placeId": "kaal-bhairav"
+  },
+  {
+    "path": "/varanasi-tour/temples/sankat-mochan/",
+    "title": "Sankat Mochan Temple",
+    "description": "A popular Hanuman temple in southern Varanasi.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/temples/",
+    "varanasiView": "place",
+    "placeId": "sankat-mochan"
+  },
+  {
+    "path": "/varanasi-tour/temples/durga-kund/",
+    "title": "Durga Kund Temple",
+    "description": "A temple dedicated to Goddess Durga near Durga Kund.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/temples/",
+    "varanasiView": "place",
+    "placeId": "durga-kund"
+  },
+  {
+    "path": "/varanasi-tour/temples/tulsi-manas/",
+    "title": "Tulsi Manas Temple",
+    "description": "Explore a temple associated with the devotional tradition of the Ramcharitmanas.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/temples/",
+    "varanasiView": "place",
+    "placeId": "tulsi-manas"
+  },
+  {
+    "path": "/varanasi-tour/temples/new-vishwanath/",
+    "title": "New Vishwanath Temple",
+    "description": "Visit the Shiva temple on the Banaras Hindu University campus.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/temples/",
+    "varanasiView": "place",
+    "placeId": "new-vishwanath"
+  },
+  {
+    "path": "/varanasi-tour/ghats/assi/",
+    "title": "Assi Ghat",
+    "description": "A popular riverfront stop for a morning experience.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/ghats/",
+    "varanasiView": "place",
+    "placeId": "assi"
+  },
+  {
+    "path": "/varanasi-tour/ghats/dashashwamedh/",
+    "title": "Dashashwamedh Ghat",
+    "description": "A central riverfront landmark and a popular location for the evening Aarti.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/ghats/",
+    "varanasiView": "place",
+    "placeId": "dashashwamedh"
+  },
+  {
+    "path": "/varanasi-tour/ghats/manikarnika/",
+    "title": "Manikarnika Ghat",
+    "description": "A sacred cremation ghat. Observe customary privacy and photography restrictions.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/ghats/",
+    "varanasiView": "place",
+    "placeId": "manikarnika"
+  },
+  {
+    "path": "/varanasi-tour/ghats/harishchandra/",
+    "title": "Harishchandra Ghat",
+    "description": "A sacred cremation ghat; visitors should respect rituals and privacy.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/ghats/",
+    "varanasiView": "place",
+    "placeId": "harishchandra"
+  },
+  {
+    "path": "/varanasi-tour/ghats/panchganga/",
+    "title": "Panchganga Ghat",
+    "description": "Explore one of the historic riverfront ghats.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/ghats/",
+    "varanasiView": "place",
+    "placeId": "panchganga"
+  },
+  {
+    "path": "/varanasi-tour/ghats/namo/",
+    "title": "Namo Ghat",
+    "description": "Visit a prominent contemporary riverfront space.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/ghats/",
+    "varanasiView": "place",
+    "placeId": "namo"
+  },
+  {
+    "path": "/varanasi-tour/ganga-aarti/aarti/",
+    "title": "Evening Ganga Aarti",
+    "description": "Discuss preferred viewing arrangements; ceremony schedule and access can vary.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/ganga-aarti/",
+    "varanasiView": "place",
+    "placeId": "aarti"
+  },
+  {
+    "path": "/varanasi-tour/ganga-aarti/subah/",
+    "title": "Subah-e-Banaras",
+    "description": "Discover the morning devotional and cultural experience at Assi Ghat.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/ganga-aarti/",
+    "varanasiView": "place",
+    "placeId": "subah"
+  },
+  {
+    "path": "/varanasi-tour/boat-rides/sunrise-boat/",
+    "title": "Sunrise Boat Ride",
+    "description": "Explore the ghats from the river, subject to weather, river conditions and permissions.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/boat-rides/",
+    "varanasiView": "place",
+    "placeId": "sunrise-boat"
+  },
+  {
+    "path": "/varanasi-tour/boat-rides/evening-boat/",
+    "title": "Evening Boat Experience",
+    "description": "Discuss river sightseeing and Aarti viewing options. Boarding location to be confirmed.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/boat-rides/",
+    "varanasiView": "place",
+    "placeId": "evening-boat"
+  },
+  {
+    "path": "/varanasi-tour/heritage-walks/old-city/",
+    "title": "Old City Heritage Walk",
+    "description": "Walk through lanes and traditional neighbourhoods with a local guide.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/heritage-walks/",
+    "varanasiView": "place",
+    "placeId": "old-city"
+  },
+  {
+    "path": "/varanasi-tour/heritage-walks/ramnagar/",
+    "title": "Ramnagar Fort",
+    "description": "Explore the riverside fort and its museum collection. Confirm opening before travelling.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/heritage-walks/",
+    "varanasiView": "place",
+    "placeId": "ramnagar"
+  },
+  {
+    "path": "/varanasi-tour/heritage-walks/kabir-math/",
+    "title": "Kabir Math",
+    "description": "Discover the devotional heritage associated with Sant Kabir.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/heritage-walks/",
+    "varanasiView": "place",
+    "placeId": "kabir-math"
+  },
+  {
+    "path": "/varanasi-tour/heritage-walks/bhu/",
+    "title": "Banaras Hindu University",
+    "description": "Explore the educational and cultural heritage of the university campus.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/heritage-walks/",
+    "varanasiView": "place",
+    "placeId": "bhu"
+  },
+  {
+    "path": "/varanasi-tour/heritage-walks/bharat-kala/",
+    "title": "Bharat Kala Bhavan",
+    "description": "Discuss a visit to the university museum, subject to access and opening days.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/heritage-walks/",
+    "varanasiView": "place",
+    "placeId": "bharat-kala"
+  },
+  {
+    "path": "/varanasi-tour/pooja/rudrabhishek/",
+    "title": "Rudrabhishek",
+    "description": "Discuss a Shiva worship ceremony; details and venue require confirmation.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/pooja/",
+    "varanasiView": "place",
+    "placeId": "rudrabhishek"
+  },
+  {
+    "path": "/varanasi-tour/pooja/havan/",
+    "title": "Havan and Anushthan",
+    "description": "Enquire about priest, materials, venue and ceremony arrangements.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/pooja/",
+    "varanasiView": "place",
+    "placeId": "havan"
+  },
+  {
+    "path": "/varanasi-tour/food-and-shopping/breakfast/",
+    "title": "Banarasi Breakfast",
+    "description": "Explore kachori, sabzi, jalebi and other local favourites with dietary preferences in mind.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/food-and-shopping/",
+    "varanasiView": "place",
+    "placeId": "breakfast"
+  },
+  {
+    "path": "/varanasi-tour/food-and-shopping/silk/",
+    "title": "Banarasi Silk & Weaving",
+    "description": "Discover traditional textiles and discuss a weaving or shopping visit.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/food-and-shopping/",
+    "varanasiView": "place",
+    "placeId": "silk"
+  },
+  {
+    "path": "/varanasi-tour/food-and-shopping/food-walk/",
+    "title": "Banarasi Food Walk",
+    "description": "Explore local snacks, sweets and paan with a guide.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/food-and-shopping/",
+    "varanasiView": "place",
+    "placeId": "food-walk"
+  },
+  {
+    "path": "/varanasi-tour/nearby-destinations/sarnath/",
+    "title": "Sarnath",
+    "description": "Visit the Buddhist heritage area associated with the Buddha’s first teaching.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/nearby-destinations/",
+    "varanasiView": "place",
+    "placeId": "sarnath"
+  },
+  {
+    "path": "/varanasi-tour/nearby-destinations/chunar/",
+    "title": "Chunar Fort",
+    "description": "Explore a historic fort overlooking the Ganga.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/nearby-destinations/",
+    "varanasiView": "place",
+    "placeId": "chunar"
+  },
+  {
+    "path": "/varanasi-tour/nearby-destinations/vindhyachal/",
+    "title": "Vindhyachal",
+    "description": "Plan a pilgrimage to Vindhyavasini Devi and associated shrines.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/nearby-destinations/",
+    "varanasiView": "place",
+    "placeId": "vindhyachal"
+  },
+  {
+    "path": "/varanasi-tour/nearby-destinations/prayagraj/",
+    "title": "Prayagraj",
+    "description": "Extend your pilgrimage to Triveni Sangam.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/nearby-destinations/",
+    "varanasiView": "place",
+    "placeId": "prayagraj"
+  },
+  {
+    "path": "/varanasi-tour/nearby-destinations/ayodhya/",
+    "title": "Ayodhya",
+    "description": "Discuss a separate pilgrimage extension to Ayodhya.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/nearby-destinations/",
+    "varanasiView": "place",
+    "placeId": "ayodhya"
+  },
+  {
+    "path": "/varanasi-tour/festivals/dev-deepawali/",
+    "title": "Dev Deepawali",
+    "description": "Experience the festival of lamps along the ghats. Confirm date and arrangements.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/festivals/",
+    "varanasiView": "place",
+    "placeId": "dev-deepawali"
+  },
+  {
+    "path": "/varanasi-tour/festivals/mahashivratri/",
+    "title": "Maha Shivaratri",
+    "description": "Plan a Shiva pilgrimage during the festival, with crowd and access arrangements in mind.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/festivals/",
+    "varanasiView": "place",
+    "placeId": "mahashivratri"
+  },
+  {
+    "path": "/varanasi-tour/panchkoshi-yatra/panchkoshi/",
+    "title": "Panchkoshi Parikrama",
+    "description": "Discuss the traditional circumambulatory pilgrimage, pace, stops and accommodation with our team.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/panchkoshi-yatra/",
+    "varanasiView": "place",
+    "placeId": "panchkoshi"
+  },
+  {
+    "path": "/varanasi-tour/panchkoshi-yatra/kardameshwar/",
+    "title": "Kardameshwar Mahadev",
+    "description": "A shrine visited on the traditional Panchkoshi route.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/panchkoshi-yatra/",
+    "varanasiView": "place",
+    "placeId": "kardameshwar"
+  },
+  {
+    "path": "/varanasi-tour/panchkoshi-yatra/bhimchandi/",
+    "title": "Bhimchandi Devi",
+    "description": "A traditional Panchkoshi pilgrimage stop.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/panchkoshi-yatra/",
+    "varanasiView": "place",
+    "placeId": "bhimchandi"
+  },
+  {
+    "path": "/varanasi-tour/panchkoshi-yatra/rameshwar/",
+    "title": "Rameshwar Mahadev",
+    "description": "Discuss a visit to this traditional pilgrimage stop.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/panchkoshi-yatra/",
+    "varanasiView": "place",
+    "placeId": "rameshwar"
+  },
+  {
+    "path": "/varanasi-tour/panchkoshi-yatra/shivpur/",
+    "title": "Shivpur",
+    "description": "A traditional stop on the Panchkoshi pilgrimage.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/panchkoshi-yatra/",
+    "varanasiView": "place",
+    "placeId": "shivpur"
+  },
+  {
+    "path": "/varanasi-tour/panchkoshi-yatra/kapildhara/",
+    "title": "Kapildhara",
+    "description": "A traditional stop on the Panchkoshi pilgrimage.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/panchkoshi-yatra/",
+    "varanasiView": "place",
+    "placeId": "kapildhara"
+  },
+  {
+    "path": "/varanasi-tour/packages/one-day/",
+    "title": "Kashi Darshan – 1 day",
+    "description": "A focused introduction to Kashi’s sacred shrines and riverfront.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/packages/",
+    "varanasiView": "package",
+    "packageId": "one-day"
+  },
+  {
+    "path": "/varanasi-tour/packages/two-days/",
+    "title": "Complete Kashi – 2 days",
+    "description": "Darshan, sunrise on the river, old city lanes and cultural landmarks.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/packages/",
+    "varanasiView": "package",
+    "packageId": "two-days"
+  },
+  {
+    "path": "/varanasi-tour/packages/three-days/",
+    "title": "Varanasi & Sarnath – 3 days",
+    "description": "A combination of the spiritual city and Buddhist heritage.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/packages/",
+    "varanasiView": "package",
+    "packageId": "three-days"
+  },
+  {
+    "path": "/varanasi-tour/packages/extended-pilgrimage/",
+    "title": "Extended Pilgrimage – 4–5 days",
+    "description": "A flexible Kashi journey with selected regional pilgrimages.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/packages/",
+    "varanasiView": "package",
+    "packageId": "extended-pilgrimage"
+  },
+  {
+    "path": "/varanasi-tour/packages/panchkoshi/",
+    "title": "Kashi Panchkoshi Yatra – Flexible duration",
+    "description": "A traditional pilgrimage with a pace tailored to your group.",
+    "kind": "tour",
+    "parent": "/varanasi-tour/packages/",
+    "varanasiView": "package",
+    "packageId": "panchkoshi"
   }
 ]
